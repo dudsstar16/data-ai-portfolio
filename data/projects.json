@@ -220,28 +220,24 @@
         "createdAt": "2026-08-27T11:54:20Z",
         "updatedAt": "2026-11-22T14:25:21Z",
         "readmeEvidence": {
-          "complete": true,
-          "checkedAt": "2026-11-23T21:19:09.828Z",
+          "complete": false,
           "signals": [
-            "problem",
-            "data",
-            "method",
-            "validation",
-            "result",
-            "run"
+            "data"
           ]
-        }
+        },
+        "pushedAt": "2026-12-04T22:08:36Z",
+        "readmeVersion": 2
       },
       "curation": {
-        "decision": "maintain-current-decision",
-        "confidence": "n/a",
+        "decision": "review-evidence",
+        "confidence": "medium",
         "reasons": [
-          "aderência abaixo da pontuação mínima",
-          "menos de dois pilares de competência identificados",
-          "limite de projetos publicados já ocupado"
+          "README precisa demonstrar problema, dados, método, validação, resultado e execução",
+          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-23T22:58:58.140Z"
+        "reviewedAt": "2026-12-04T22:10:18.946Z"
       }
     },
     {
@@ -266,21 +262,21 @@
         "updatedAt": "2026-10-19T14:48:14Z",
         "readmeEvidence": {
           "complete": false,
-          "checkedAt": "2026-11-23T21:19:10.428Z",
           "signals": []
-        }
+        },
+        "pushedAt": "2026-10-19T14:22:23Z",
+        "readmeVersion": 2
       },
       "curation": {
-        "decision": "maintain-current-decision",
-        "confidence": "n/a",
+        "decision": "review-evidence",
+        "confidence": "medium",
         "reasons": [
-          "aderência abaixo da pontuação mínima",
-          "menos de dois pilares de competência identificados",
-          "limite de projetos publicados já ocupado",
-          "README ainda não demonstra problema, dados, método, validação, resultado e execução"
+          "README precisa demonstrar problema, dados, método, validação, resultado e execução",
+          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.947Z"
       }
     },
     {
@@ -305,21 +301,21 @@
         "updatedAt": "2026-08-11T00:12:08Z",
         "readmeEvidence": {
           "complete": false,
-          "checkedAt": "2026-11-23T21:19:11.185Z",
           "signals": []
-        }
+        },
+        "pushedAt": "2026-08-11T00:12:03Z",
+        "readmeVersion": 2
       },
       "curation": {
-        "decision": "maintain-current-decision",
-        "confidence": "n/a",
+        "decision": "review-evidence",
+        "confidence": "medium",
         "reasons": [
-          "aderência abaixo da pontuação mínima",
-          "menos de dois pilares de competência identificados",
-          "limite de projetos publicados já ocupado",
-          "README ainda não demonstra problema, dados, método, validação, resultado e execução"
+          "README precisa demonstrar problema, dados, método, validação, resultado e execução",
+          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.947Z"
       }
     },
     {
@@ -342,20 +338,21 @@
         "updatedAt": "2026-08-05T00:13:35Z",
         "readmeEvidence": {
           "complete": false,
-          "checkedAt": "2026-11-23T21:19:11.519Z",
           "signals": []
-        }
+        },
+        "pushedAt": "2026-08-05T00:04:05Z",
+        "readmeVersion": 2
       },
       "curation": {
-        "decision": "maintain-current-decision",
-        "confidence": "n/a",
+        "decision": "review-evidence",
+        "confidence": "medium",
         "reasons": [
-          "aderência abaixo da pontuação mínima",
-          "limite de projetos publicados já ocupado",
-          "README ainda não demonstra problema, dados, método, validação, resultado e execução"
+          "README precisa demonstrar problema, dados, método, validação, resultado e execução",
+          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.947Z"
       }
     },
     {
@@ -378,25 +375,21 @@
         "updatedAt": "2026-07-16T00:53:17Z",
         "readmeEvidence": {
           "complete": false,
-          "checkedAt": "2026-11-23T21:19:12.066Z",
-          "signals": [
-            "problem",
-            "data",
-            "result",
-            "run"
-          ]
-        }
+          "signals": []
+        },
+        "pushedAt": "2026-07-16T00:53:14Z",
+        "readmeVersion": 2
       },
       "curation": {
-        "decision": "maintain-current-decision",
-        "confidence": "n/a",
+        "decision": "review-evidence",
+        "confidence": "medium",
         "reasons": [
-          "aderência abaixo da pontuação mínima",
-          "limite de projetos publicados já ocupado",
-          "README ainda não demonstra problema, dados, método, validação, resultado e execução"
+          "README precisa demonstrar problema, dados, método, validação, resultado e execução",
+          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.947Z"
       }
     },
     {
@@ -421,24 +414,24 @@
         "updatedAt": "2026-05-04T02:05:00Z",
         "readmeEvidence": {
           "complete": false,
-          "checkedAt": "2026-11-23T21:19:12.455Z",
           "signals": [
             "problem",
-            "data",
-            "run"
+            "data"
           ]
-        }
+        },
+        "pushedAt": "2026-05-04T02:04:56Z",
+        "readmeVersion": 2
       },
       "curation": {
-        "decision": "maintain-current-decision",
-        "confidence": "n/a",
+        "decision": "review-evidence",
+        "confidence": "medium",
         "reasons": [
-          "aderência abaixo da pontuação mínima",
-          "limite de projetos publicados já ocupado",
-          "README ainda não demonstra problema, dados, método, validação, resultado e execução"
+          "README precisa demonstrar problema, dados, método, validação, resultado e execução",
+          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.947Z"
       }
     },
     {
@@ -463,23 +456,21 @@
         "updatedAt": "2026-03-20T23:32:39Z",
         "readmeEvidence": {
           "complete": false,
-          "checkedAt": "2026-11-23T21:19:12.862Z",
-          "signals": [
-            "data"
-          ]
-        }
+          "signals": []
+        },
+        "pushedAt": "2026-03-20T23:32:36Z",
+        "readmeVersion": 2
       },
       "curation": {
-        "decision": "maintain-current-decision",
-        "confidence": "n/a",
+        "decision": "review-evidence",
+        "confidence": "medium",
         "reasons": [
-          "aderência abaixo da pontuação mínima",
-          "menos de dois pilares de competência identificados",
-          "limite de projetos publicados já ocupado",
-          "README ainda não demonstra problema, dados, método, validação, resultado e execução"
+          "README precisa demonstrar problema, dados, método, validação, resultado e execução",
+          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.947Z"
       }
     },
     {
@@ -504,28 +495,27 @@
         "updatedAt": "2026-09-07T01:27:56Z",
         "readmeEvidence": {
           "complete": false,
-          "checkedAt": "2026-09-11T14:24:09.600Z",
           "signals": [
-            "data",
-            "run"
+            "data"
           ]
-        }
+        },
+        "pushedAt": "2026-09-07T01:27:52Z",
+        "readmeVersion": 2
       },
       "automation": {
         "discoveredBy": "github-sync-v2",
         "discoveredAt": "2026-09-11T14:24:09.600Z"
       },
       "curation": {
-        "decision": "review-replacement-or-evidence",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência abaixo da pontuação mínima",
-          "menos de dois pilares de competência identificados",
-          "limite de projetos publicados já ocupado",
-          "README ainda não demonstra problema, dados, método, validação, resultado e execução"
+          "README precisa demonstrar problema, dados, método, validação, resultado e execução",
+          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.947Z"
       }
     },
     {
@@ -548,31 +538,27 @@
         "updatedAt": "2026-09-11T17:39:59Z",
         "readmeEvidence": {
           "complete": false,
-          "checkedAt": "2026-11-23T21:19:10.810Z",
           "signals": [
-            "problem",
-            "data",
-            "validation",
-            "result",
-            "run"
+            "data"
           ]
-        }
+        },
+        "pushedAt": "2026-11-22T15:38:20Z",
+        "readmeVersion": 2
       },
       "automation": {
         "discoveredBy": "github-sync-v2",
         "discoveredAt": "2026-09-11T17:35:18.358Z"
       },
       "curation": {
-        "decision": "review-replacement-or-evidence",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência abaixo da pontuação mínima",
-          "menos de dois pilares de competência identificados",
-          "limite de projetos publicados já ocupado",
-          "README ainda não demonstra problema, dados, método, validação, resultado e execução"
+          "README precisa demonstrar problema, dados, método, validação, resultado e execução",
+          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-23T22:58:58.140Z"
+        "reviewedAt": "2026-12-04T22:10:18.947Z"
       }
     },
     {
@@ -753,29 +739,28 @@
         "updatedAt": "2026-10-14T11:56:33Z",
         "readmeEvidence": {
           "complete": false,
-          "checkedAt": "2026-11-22T12:58:23.399Z",
           "signals": [
             "data",
-            "validation",
             "run"
           ]
-        }
+        },
+        "pushedAt": "2026-10-14T11:56:29Z",
+        "readmeVersion": 2
       },
       "automation": {
         "discoveredBy": "github-sync-v2",
         "discoveredAt": "2026-11-22T12:58:23.399Z"
       },
       "curation": {
-        "decision": "review-replacement-or-evidence",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência abaixo da pontuação mínima",
-          "menos de dois pilares de competência identificados",
-          "limite de projetos publicados já ocupado",
-          "README ainda não demonstra problema, dados, método, validação, resultado e execução"
+          "README precisa demonstrar problema, dados, método, validação, resultado e execução",
+          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.947Z"
       }
     }
   ]

@@ -327,15 +327,27 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.948Z"
       },
-      "durationHours": 6
+      "durationHours": 6,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "algoritmos-e-logica-de-programacao",
@@ -348,14 +360,14 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.948Z"
       },
       "durationHours": 2,
       "automation": {
@@ -364,8 +376,11 @@
         "evidence": {
           "textExtracted": true,
           "titleEvidence": true,
-          "sourcePages": 1,
-          "checkedAt": "2026-11-21T21:47:17.900Z"
+          "titleInText": true,
+          "dateInText": true,
+          "issuerInText": true,
+          "holderInText": true,
+          "sourcePages": 1
         }
       }
     },
@@ -380,16 +395,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.949Z"
       },
-      "durationHours": 1
+      "durationHours": 1,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "ambiente-de-desenvolvimento-e-primeiros-passos-com-python",
@@ -402,16 +429,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.949Z"
       },
-      "durationHours": 1
+      "durationHours": 1,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "aperfeicoando-a-logica-e-pensamento-computacional",
@@ -424,16 +463,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.949Z"
       },
-      "durationHours": 1
+      "durationHours": 1,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "aplicacoes-e-impacto-da-ia",
@@ -446,16 +497,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.949Z"
       },
-      "durationHours": 1
+      "durationHours": 1,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "arquitetura-de-computadores",
@@ -468,15 +531,27 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.950Z"
       },
-      "durationHours": 8
+      "durationHours": 8,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "boas-vindas-do-curso-cientista-de-dados-alura",
@@ -489,16 +564,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.950Z"
       },
-      "durationHours": 1
+      "durationHours": 1,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "conhecendo-a-linguagem-de-programacao-python",
@@ -511,16 +598,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.950Z"
       },
-      "durationHours": 2
+      "durationHours": 2,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "criando-um-portfolio-vencedor-dio",
@@ -533,16 +632,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.950Z"
       },
-      "durationHours": 1
+      "durationHours": 1,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "cuidado-integral-esperancar-cuidado-integral",
@@ -555,13 +666,14 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.950Z"
       },
       "durationHours": 15,
       "automation": {
@@ -570,8 +682,11 @@
         "evidence": {
           "textExtracted": true,
           "titleEvidence": true,
-          "sourcePages": 2,
-          "checkedAt": "2026-11-21T21:47:18.174Z"
+          "titleInText": false,
+          "dateInText": true,
+          "issuerInText": true,
+          "holderInText": true,
+          "sourcePages": 2
         }
       }
     },
@@ -586,15 +701,27 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.950Z"
       },
-      "durationHours": 8
+      "durationHours": 8,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "curso-iniciante-de-bi",
@@ -632,16 +759,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.950Z"
       },
-      "durationHours": 0.8
+      "durationHours": 0.8,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "dicas-de-comunicacao-escrita-soft-skills",
@@ -654,16 +793,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.951Z"
       },
-      "durationHours": 1.25
+      "durationHours": 1.25,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "dicas-de-comunicacao-oral-soft-skills",
@@ -676,16 +827,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.951Z"
       },
-      "durationHours": 1.67
+      "durationHours": 1.67,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "estruturas-condicionais-e-de-repeticao-em-python",
@@ -698,16 +861,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.951Z"
       },
-      "durationHours": 2
+      "durationHours": 2,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "excel-basico-iniciante",
@@ -720,16 +895,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.951Z"
       },
-      "durationHours": 1
+      "durationHours": 1,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "foco-soft-skills",
@@ -742,15 +929,27 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.951Z"
       },
-      "durationHours": 10
+      "durationHours": 10,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "genero-lutas-e-conquistas-esperancar-genero-lutas-e-conquistas",
@@ -763,13 +962,14 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.951Z"
       },
       "durationHours": 15,
       "automation": {
@@ -778,8 +978,11 @@
         "evidence": {
           "textExtracted": true,
           "titleEvidence": true,
-          "sourcePages": 2,
-          "checkedAt": "2026-11-21T21:47:18.363Z"
+          "titleInText": false,
+          "dateInText": true,
+          "issuerInText": true,
+          "holderInText": true,
+          "sourcePages": 2
         }
       }
     },
@@ -794,15 +997,27 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.952Z"
       },
-      "durationHours": 6
+      "durationHours": 6,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "inteligencia-emocional-brb-soft-skills",
@@ -815,16 +1030,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.952Z"
       },
-      "durationHours": 0.5
+      "durationHours": 0.5,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "inteligencia-emocional-soft-skills",
@@ -837,15 +1064,27 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.952Z"
       },
-      "durationHours": 6
+      "durationHours": 6,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "intensivao-em-python",
@@ -858,15 +1097,27 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.952Z"
       },
-      "durationHours": 8
+      "durationHours": 8,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "introducao-a-analise-de-dados-power-bi",
@@ -913,16 +1164,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.952Z"
       },
-      "durationHours": 1
+      "durationHours": 1,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "introducao-a-ia",
@@ -935,16 +1198,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.952Z"
       },
-      "durationHours": 1
+      "durationHours": 1,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "introducao-ao-excel-365",
@@ -957,16 +1232,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.952Z"
       },
-      "durationHours": 1
+      "durationHours": 1,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "linguagem-c-e-stl",
@@ -979,15 +1266,27 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.953Z"
       },
-      "durationHours": 8
+      "durationHours": 8,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": true,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "logica-de-programacao-com-lacos-e-listas-em-javascript",
@@ -1000,15 +1299,27 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.953Z"
       },
-      "durationHours": 4
+      "durationHours": 4,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": true,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "logica-de-programacao-com-o-jogo-pong-e-javascript",
@@ -1021,15 +1332,27 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.953Z"
       },
-      "durationHours": 6
+      "durationHours": 6,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": true,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "manipulando-strings-com-python",
@@ -1042,16 +1365,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.953Z"
       },
-      "durationHours": 2
+      "durationHours": 2,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "natural-ou-fake-natty",
@@ -1064,16 +1399,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.953Z"
       },
-      "durationHours": 1
+      "durationHours": 1,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "pacto-educativo-global-esperancar-pacto-educativo-global",
@@ -1086,13 +1433,14 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.953Z"
       },
       "durationHours": 15,
       "automation": {
@@ -1101,8 +1449,11 @@
         "evidence": {
           "textExtracted": true,
           "titleEvidence": true,
-          "sourcePages": 2,
-          "checkedAt": "2026-11-21T21:47:18.612Z"
+          "titleInText": false,
+          "dateInText": true,
+          "issuerInText": true,
+          "holderInText": true,
+          "sourcePages": 2
         }
       }
     },
@@ -1117,16 +1468,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.953Z"
       },
-      "durationHours": 0.4
+      "durationHours": 0.4,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "processamento-de-linguagem-natural",
@@ -1139,16 +1502,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.954Z"
       },
-      "durationHours": 1
+      "durationHours": 1,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "simplificando-tarefas-e-ganhando-foco-com-ia-no-dia-a-dia",
@@ -1161,16 +1536,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.954Z"
       },
-      "durationHours": 1
+      "durationHours": 1,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "tecnicas-de-engenharia-de-prompt",
@@ -1183,16 +1570,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.954Z"
       },
-      "durationHours": 2
+      "durationHours": 2,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "tecnologia-e-sustentabilidade-esperancar-tecnologia-e-sustentabilidade",
@@ -1205,13 +1604,14 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.954Z"
       },
       "durationHours": 15,
       "automation": {
@@ -1220,8 +1620,11 @@
         "evidence": {
           "textExtracted": true,
           "titleEvidence": true,
-          "sourcePages": 2,
-          "checkedAt": "2026-11-21T21:47:18.724Z"
+          "titleInText": false,
+          "dateInText": true,
+          "issuerInText": true,
+          "holderInText": true,
+          "sourcePages": 2
         }
       }
     },
@@ -1236,13 +1639,14 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.954Z"
       },
       "durationHours": 15,
       "automation": {
@@ -1251,8 +1655,11 @@
         "evidence": {
           "textExtracted": true,
           "titleEvidence": true,
-          "sourcePages": 2,
-          "checkedAt": "2026-11-21T21:47:18.816Z"
+          "titleInText": false,
+          "dateInText": true,
+          "issuerInText": true,
+          "holderInText": true,
+          "sourcePages": 2
         }
       }
     },
@@ -1267,16 +1674,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.954Z"
       },
-      "durationHours": 2
+      "durationHours": 2,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "trabalhando-com-microsoft-copilot",
@@ -1289,16 +1708,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.954Z"
       },
-      "durationHours": 1
+      "durationHours": 1,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "treinando-uma-ia-de-aprendizagem-explore-o-poder-do-notebooklm",
@@ -1311,15 +1742,27 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.954Z"
       },
-      "durationHours": 4
+      "durationHours": 4,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "utilizando-ia-para-transformar-o-mundo-corporativo",
@@ -1332,16 +1775,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.955Z"
       },
-      "durationHours": 1
+      "durationHours": 1,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "visao-computacional",
@@ -1354,16 +1809,28 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.955Z"
       },
-      "durationHours": 1
+      "durationHours": 1,
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
+      }
     },
     {
       "id": "fundamentos-de-business-intelligence-bi",
@@ -1377,13 +1844,25 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.955Z"
+      },
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
       }
     },
     {
@@ -1398,14 +1877,26 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.955Z"
+      },
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
       }
     },
     {
@@ -1420,14 +1911,26 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.955Z"
+      },
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
       }
     },
     {
@@ -1442,13 +1945,25 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.955Z"
+      },
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
       }
     },
     {
@@ -1463,14 +1978,26 @@
       "status": "review",
       "displayOrder": null,
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.955Z"
+      },
+      "automation": {
+        "evidence": {
+          "textExtracted": false,
+          "titleEvidence": false,
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
+        }
       }
     },
     {
@@ -1490,19 +2017,23 @@
         "evidence": {
           "textExtracted": true,
           "titleEvidence": true,
-          "sourcePages": 1,
-          "checkedAt": "2026-09-11T14:24:10.338Z"
+          "titleInText": false,
+          "dateInText": true,
+          "issuerInText": true,
+          "holderInText": true,
+          "sourcePages": 1
         }
       },
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.955Z"
       }
     },
     {
@@ -1556,19 +2087,23 @@
         "evidence": {
           "textExtracted": false,
           "titleEvidence": false,
-          "sourcePages": 1,
-          "checkedAt": "2026-11-22T12:58:24.243Z"
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
         }
       },
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.955Z"
       }
     },
     {
@@ -1588,19 +2123,23 @@
         "evidence": {
           "textExtracted": false,
           "titleEvidence": false,
-          "sourcePages": 1,
-          "checkedAt": "2026-11-22T12:58:24.264Z"
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
         }
       },
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.956Z"
       }
     },
     {
@@ -1620,18 +2159,22 @@
         "evidence": {
           "textExtracted": false,
           "titleEvidence": false,
-          "sourcePages": 1,
-          "checkedAt": "2026-11-22T12:58:24.272Z"
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
         }
       },
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.956Z"
       }
     },
     {
@@ -1651,19 +2194,23 @@
         "evidence": {
           "textExtracted": false,
           "titleEvidence": false,
-          "sourcePages": 1,
-          "checkedAt": "2026-11-22T12:58:24.479Z"
+          "titleInText": false,
+          "dateInText": false,
+          "issuerInText": false,
+          "holderInText": false,
+          "sourcePages": 1
         }
       },
       "curation": {
-        "decision": "review-or-keep-complementary",
+        "decision": "review-evidence",
         "confidence": "medium",
         "reasons": [
-          "aderência insuficiente aos pilares prioritários",
-          "curso introdutório com menos de 4 horas"
+          "confirme título, emissor, data e titular no PDF",
+          "aderência insuficiente às competências do portfólio",
+          "carga horária abaixo de 4 h ou sem comprovação"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z"
+        "reviewedAt": "2026-12-04T22:10:18.956Z"
       }
     }
   ]
