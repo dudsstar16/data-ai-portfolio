@@ -70,6 +70,9 @@ git push --force-with-lease="refs/heads/$branch:$remote" origin "HEAD:refs/heads
 
 if [[ -n "$open_pr" ]]; then
   gh api --method PATCH "repos/$repo/pulls/$open_pr" -F "body=@$body" --jq .html_url
+  if ! jq -e --argjson number "$open_pr" --arg marker "$marker" '.[] | select(.number == $number and (.body | contains($marker)))' <<< "$prs" >/dev/null; then
+    gh pr comment "$open_pr" --repo "$repo" --body "@$owner, há novos candidatos na proposta de curadoria. Confira as alterações para revisar."
+  fi
   exit 0
 fi
 
