@@ -40,7 +40,7 @@ const archiveFallback = publicProjects.filter(project => !project.presentation?.
 const certFallback = JSON.parse(publicCertificatesJson).certificates.map(item =>
   `<article class="cert-item"><strong>${escape(item.title)}</strong><span>${escape(item.issuer)} · <time datetime="${escape(item.date)}">${escape(item.displayDate)}</time>${item.durationHours ? ` · ${item.durationHours} h` : ""}</span></article>`
 ).join("\n");
-const renderedPage = page
+let renderedPage = page
   .replace(/<!-- featured-fallback:start -->[\s\S]*?<!-- featured-fallback:end -->/, () => caseFallback)
   .replace(/<!-- archive-fallback:start -->[\s\S]*?<!-- archive-fallback:end -->/, () => archiveFallback)
   .replace(/<!-- cert-fallback:start -->[\s\S]*?<!-- cert-fallback:end -->/, () => certFallback)
@@ -76,8 +76,11 @@ for (const folder of ["styles", "scripts", "fonts"]) {
     const contentType = assetTypes[file.name.split(".").pop()];
     if (!file.isFile() || !contentType) continue;
     const path = `${directory}/${file.name}`;
+    const contents = await readFile(path);
+    const revision = createHash("sha256").update(contents).digest("hex").slice(0, 12);
+    renderedPage = renderedPage.replaceAll(`"./${path}"`, `"./${path}?v=${revision}"`);
     interfaceAssets.push([`/${path}`, {
-      base64: (await readFile(path)).toString("base64"),
+      base64: contents.toString("base64"),
       contentType
     }]);
   }
