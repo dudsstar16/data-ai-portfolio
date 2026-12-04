@@ -1,34 +1,16 @@
 # Atualização de projetos e certificados
 
-O portfólio separa o conteúdo aprovado dos itens que ainda precisam de revisão:
+O site e o currículo usam a seleção aprovada nos catálogos. O site exibe quatro cases, até nove projetos no total e a seleção de certificados. O currículo reaproveita os quatro cases e tem uma seleção própria de certificados. Use os campos de ordem editorial no catálogo para ajustar a apresentação.
 
-- `data/projects.json`: projetos publicados e repositórios encontrados no GitHub.
-- `data/certificates.json`: certificações publicadas e PDFs encontrados em `curriculo/06-certificados`.
-- `curriculo/04-revisao/painel-profissional.md`: recomendações de priorização geradas a partir dos catálogos e do perfil de carreira.
-- `status: "published"`: candidato a aparecer no site; a curadoria mantém no máximo oito itens visíveis.
-- `status: "review"`: permanece apenas no catálogo até a validação editorial.
+## Como entram conteúdos novos
 
-## Rodar localmente
+- **Projetos:** publique um repositório na conta GitHub do portfólio. O GitHub Actions verifica os repositórios públicos diariamente às 12h37 UTC (9h37 em Brasília), além de permitir rodar manualmente. Para concorrer aos destaques, apresente no README problema, dados, método, validação, resultado e instruções de execução em seções claras.
+- **Certificados:** copie um PDF autorizado para publicação diretamente para a pasta `curriculo/06-certificados/` ou envie-o a essa pasta no GitHub. O repositório é público. Confira se o documento contém apenas informações que você deseja compartilhar. A tarefa do Windows verifica a pasta no login e a cada 30 minutos enquanto você estiver conectada, envia somente PDFs novos e aguarda quando houver outras alterações locais. O processamento começa quando o push chega a `master`.
+- **Análise:** o workflow atualiza as evidências e a fila do painel profissional. Uma troca precisa melhorar a seleção no mesmo pilar profissional. O PR terá a proposta, o motivo, o PDF atualizado quando necessário e a validação. Caso o GitHub bloqueie a criação de PR pela automação, a issue inclui um link para comparar a branch da proposta; nessa tela, abra o PR para revisar e aprovar.
+- **Aviso:** acompanhe PRs e issues do repositório pelo GitHub. A primeira proposta identifica a conta proprietária. O PR aberto é atualizado pelo mesmo workflow; os destaques mudam quando o PR é integrado a `master`.
 
-```bash
-npm run sync:github
-npm run sync:certificates
-npm run career:review
-```
+## Tarefa local e diagnóstico
 
-Para conferir o que seria descoberto sem alterar arquivos:
+No Windows, execute `automation/install-certificate-task.ps1` para instalar ou atualizar a tarefa `PortfolioDudsCertificateIngestion`. Ela usa a sessão do usuário para enviar ao GitHub com a autenticação do Git já configurada. O log fica em `automation/certificate-watch.log`. Se o remoto avançar após um erro de envio, sincronize o commit local de certificados com `master` antes da próxima rodada.
 
-```bash
-npm run sync:github -- --dry-run
-npm run sync:certificates -- --dry-run
-```
-
-O mantenedor registra a decisão em `curation`. Certificados novos só entram automaticamente quando o PDF confirma título, emissor e data, a instituição é reconhecida, há aderência profissional e a carga horária é de ao menos quatro horas (ou se for credencial profissional). Projetos exigem README com problema, dados, método, validação, resultado e instruções de execução.
-
-## Pull Request automático
-
-O workflow `.github/workflows/sync-portfolio-content.yml` roda semanalmente, quando um certificado chega ao GitHub e também pode ser iniciado manualmente. Ele aplica automaticamente apenas decisões rastreáveis e seguras.
-
-Para que copiar um PDF para a pasta local seja suficiente, execute uma vez `automation/install-certificate-task.ps1`. A tarefa do Windows processa PDFs novos, atualiza somente os arquivos gerenciados e interrompe o envio se encontrar outras alterações locais.
-
-O painel continua explicando a decisão. Itens sem evidência, cursos introdutórios e possíveis substituições permanecem em revisão.
+Use `npm run content:sync` para consultar as fontes, atualizar os catálogos e sincronizar o texto do currículo. Para simular recomendações, rode `npm run curate:content -- --dry-run`. Use `npm run check` antes de enviar alterações editoriais e confira as ações do GitHub para acompanhar a publicação.

@@ -88,7 +88,7 @@ const reviewProjects = projects.filter(item => item.status === "review");
 const publishedCertificates = certificates.filter(item => item.status === "published");
 const visibleCertificates = publishedCertificates.filter(item => item.curation?.siteVisible !== false);
 const reviewCertificates = certificates.filter(item => item.status === "review");
-const highlightedIds = new Set(publishedProjects.slice(0, profile.selectionPolicy.portfolioProjectLimit).map(item => item.id));
+const highlightedIds = new Set(publishedProjects.filter(item => item.presentation?.featured).map(item => item.id));
 const selectedCertificateIds = new Set(visibleCertificates
   .filter(item => item.issuer && item.date)
   .slice(0, profile.selectionPolicy.siteCertificateLimit)
@@ -96,7 +96,7 @@ const selectedCertificateIds = new Set(visibleCertificates
 const publishedCoverage = new Set(publishedProjects.flatMap(item => item.matches.map(match => match.id)));
 const coverageGaps = profile.competencyPillars.filter(pillar => !publishedCoverage.has(pillar.id));
 const missingCertificateMetadata = certificates.filter(item => !item.issuer || !item.date).length;
-const selectedCertificates = certificates.filter(item => selectedCertificateIds.has(item.id));
+const selectedCertificates = certificates.filter(item => selectedCertificateIds.has(item.id)).sort((a, b) => a.displayOrder - b.displayOrder);
 const deprioritizedPublishedCertificates = publishedCertificates.filter(item => !selectedCertificateIds.has(item.id));
 const priorityReviewCertificates = reviewCertificates.filter(item => item.score >= 5).slice(0, 10);
 const certificateDecisionList = [
@@ -184,8 +184,8 @@ ${certificateRows}
 
 1. Adicione PDFs em \`curriculo/06-certificados/\` ou mantenha os projetos públicos no GitHub.
 2. Rode \`npm run content:sync\` para descobrir itens e reconstruir este painel.
-3. Revise título, instituição, data, descrição, evidência e confidencialidade.
-4. Só então altere \`status\` para \`published\` e defina \`displayOrder\`.
+3. Revise título, instituição, data, descrição e evidência no PR ou na issue de curadoria.
+4. As seleções aprovadas são sincronizadas com o currículo e o site após o merge.
 
 O script nunca publica conteúdo, nunca altera o currículo e nunca decide sozinho em nome de Eduarda.
 `;

@@ -3,13 +3,17 @@ name: Atualizar conteúdo profissional
 on:
   workflow_dispatch:
   push:
+    branches: [master]
     paths:
       - "curriculo/06-certificados/**/*.pdf"
+      - "curriculo/06-certificados/**/*.PDF"
   schedule:
-    - cron: "30 12 * * 1"
+    - cron: "37 12 * * *"
 
 permissions:
   contents: write
+  pull-requests: write
+  issues: write
 
 concurrency:
   group: portfolio-content-sync
@@ -17,35 +21,31 @@ concurrency:
 
 jobs:
   sync-content:
+    if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
     steps:
-      - name: Baixar repositório
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Preparar Node.js
-        uses: actions/setup-node@v4
+          ref: master
+      - uses: actions/setup-node@v4
         with:
           node-version: "22"
           cache: npm
-
-      - name: Instalar dependências
-        run: npm ci
-
-      - name: Descobrir, decidir e sincronizar conteúdo
-        run: npm run content:automate
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Registrar atualizações seguras
-        shell: bash
+      - run: npm ci
+      - name: Descobrir e catalogar novos itens
         run: |
-          if git diff --quiet -- data/projects.json data/certificates.json curriculo/04-revisao/painel-profissional.md curriculo/02-fonte/curriculo-analista-de-dados.md curriculo/03-layout/curriculo-analista-de-dados.html public/documents/curriculo-eduarda-reis.pdf memoria/contexto-rapido.md memoria/historico-ajustes.md; then
-            exit 0
+          npm run content:sync
+          npm run check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/projects.json data/certificates.json curriculo/04-revisao/painel-profissional.md memoria/contexto-rapido.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore(content): catalog public portfolio candidates'
+            git push origin HEAD:master
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/projects.json data/certificates.json curriculo/04-revisao/painel-profissional.md curriculo/02-fonte/curriculo-analista-de-dados.md curriculo/03-layout/curriculo-analista-de-dados.html public/documents/curriculo-eduarda-reis.pdf memoria/contexto-rapido.md memoria/historico-ajustes.md
-          git commit -m "chore(content): automate portfolio updates"
-          git push
+      - name: Preparar e avisar sobre propostas
+        run: bash automation/propose-curation.sh

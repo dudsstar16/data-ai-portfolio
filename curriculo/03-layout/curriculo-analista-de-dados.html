@@ -252,6 +252,9 @@
       line-height: 1.52;
     }
     .project + .project { margin-top: 5.7mm; }
+    ul.certification-list { padding-left: 1rem; }
+    .certification-list li + li { margin-top: .35rem; }
+
     .project-name {
       font-size: 9.2pt;
       font-weight: 790;
@@ -475,7 +478,7 @@
         <section class="section">
           <h2 class="section-title">Certificações</h2>
           <!-- certificates:start -->
-<p class="certification-list">Introdução à Análise de Dados - Microsoft Power BI · Consultas SQL com Microsoft Copilot · AI Reports com Excel, GPT Agents e Claude · Insights do feedback de clientes bancários · Formação Power BI · Administrando Banco de Dados</p>
+<ul class="certification-list"><li>Formação Power BI · Alura</li><li>Cálculos com DAX · Alura</li><li>ETL no Power Query · Alura</li><li>Administrando Banco de Dados · Fundação Bradesco</li></ul>
 <!-- certificates:end -->
         </section>
       </aside>
@@ -483,30 +486,31 @@
       <main aria-label="Projetos e formação">
         <section class="section">
           <h2 class="section-title">Projetos em destaque</h2>
+<!-- projects:start -->
+          <article class="project">
+            <h3 class="project-name">Portfólio de Dashboards em Power BI</h3>
+            <span class="project-kicker">Power BI · DAX · Power Query · KPIs</span>
+            <p class="project-copy">Mais de 10 dashboards interativos em Power BI para analisar indicadores por período, região, produto ou canal. <a class="project-link" href="https://sites.google.com/view/portflioeduardareis/in%C3%ADcio">Explorar dashboards</a></p>
+          </article>
 
           <article class="project">
             <h3 class="project-name">Relatórios de Faturamento com Python</h3>
             <span class="project-kicker">Python · Pandas · OpenPyXL · PyAutoGUI</span>
-            <p class="project-copy">Automação de 4 etapas de extração, análise, consolidação e envio de relatório diário, reduzindo o processo de <strong class="metric">30 minutos para menos de 5 minutos</strong>. <a class="project-link" href="https://github.com/dudsstar16/automacao-relatorios-faturamento-python">Código</a></p>
+            <p class="project-copy">Automação de quatro etapas do relatório diário de faturamento, com redução de 30 minutos para menos de 5 minutos por execução. <a class="project-link" href="https://github.com/dudsstar16/automacao-relatorios-faturamento-python">Ver código</a></p>
           </article>
 
           <article class="project">
-            <h3 class="project-name">Portfólio de Dashboards em Power BI</h3>
-            <span class="project-kicker">Power BI · DAX · Power Query · KPIs</span>
-            <p class="project-copy">Mais de <strong class="metric">10 dashboards</strong> interativos com dados de CSV, Excel, JSON e bancos de dados para analisar indicadores por período, região, produto ou canal. <a class="project-link" href="https://sites.google.com/view/portflioeduardareis/in%C3%ADcio">Dashboards</a></p>
+            <h3 class="project-name">Desafio Primora — ETL, Qualidade de Dados e API</h3>
+            <span class="project-kicker">Python · ETL · Qualidade de Dados · API REST</span>
+            <p class="project-copy">Projeto em equipe com ETL em Python, regras de qualidade, auditoria das transformações, PostgreSQL e disponibilização dos dados via API REST. <a class="project-link" href="https://github.com/dudsstar16/desafio-primora">Ver repositório</a></p>
           </article>
 
           <article class="project">
-            <h3 class="project-name">Horizon 2012 - Laboratório de Dados</h3>
-            <span class="project-kicker">Python · CSV · QA · Dashboards</span>
-            <p class="project-copy">Documentação e validação de <strong class="metric">4 regras de qualidade</strong> sobre <strong class="metric">300+ registros</strong>, gerando uma base limpa e confiável para dashboard e análises reprodutíveis. <a class="project-link" href="https://github.com/dudsstar16/data-horizon-lab-DIO">Projeto</a></p>
+            <h3 class="project-name">BSBora — Planejador com Multiagentes de IA e Busca Vetorial</h3>
+            <span class="project-kicker">Python · SQL · Agentes de IA · LLMs</span>
+            <p class="project-copy">Contribuição em Ciência de Dados em um protótipo colaborativo que combina catálogo, busca vetorial e agentes para recomendar roteiros no DF. <a class="project-link" href="https://github.com/aleesousa/BsBora">Ver repositório</a></p>
           </article>
-
-          <article class="project">
-            <h3 class="project-name">SyntonIA - Agente de recomendação musical</h3>
-            <span class="project-kicker">TypeScript · Next.js · OpenAI API · Spotify API · D1 · Testes</span>
-            <p class="project-copy">Agente conversacional de recomendação musical: regras determinísticas para casos simples e IA opcional, mediante consentimento, para mensagens ambíguas. Saída JSON estruturada, fallback local e revisão humana. <a class="project-link" href="https://github.com/Lucas-AV/SyntonIA">Código</a></p>
-          </article>
+<!-- projects:end -->
         </section>
 
         <section class="section">

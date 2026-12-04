@@ -87,14 +87,8 @@ function buildContextMarkdown({ profile, projects, certificates }) {
     .filter(item => item.curation?.siteVisible !== false)
     .sort((a, b) => (a.displayOrder ?? 999) - (b.displayOrder ?? 999))
     .slice(0, profile.selectionPolicy.siteCertificateLimit);
-  const resumeCerts = [...visibleCerts]
-    .sort((left, right) =>
-      scoreItem(right, profile.competencyPillars).score - scoreItem(left, profile.competencyPillars).score ||
-      (right.durationHours ?? 0) - (left.durationHours ?? 0) ||
-      (left.displayOrder ?? 999) - (right.displayOrder ?? 999) ||
-      left.title.localeCompare(right.title, "pt-BR")
-    )
-    .slice(0, profile.selectionPolicy.resumeCertificateLimit);
+  const resumeCerts = publishedCerts.filter(item => item.curation?.resumeOrder != null)
+    .sort((a, b) => a.curation.resumeOrder - b.curation.resumeOrder);
   const reviewCerts = certificates.filter(item => item.status === "review");
 
   const projectLines = publishedProjects
@@ -124,7 +118,7 @@ Leia este arquivo primeiro. Ele resume o estado atual do projeto em frases curta
 ## Site oficial e publicação
 
 - GitHub Pages: \`https://dudsstar16.github.io/data-ai-portfolio/\`. O endereço do ChatGPT Sites é legado.
-- Fonte: \`dudsstar16/data-ai-portfolio\`, branch \`master\`. O workflow \`deploy-portfolio-pages.yml\` publica após push em \`master\`, após o sucesso de **Atualizar conteúdo profissional** nessa branch ou por execução manual.
+- Fonte: \`dudsstar16/data-ai-portfolio\`, branch \`master\`. O workflow \`deploy-portfolio-pages.yml\` publica após push em \`master\` ou por execução manual.
 - Valide com \`npm run check\` e \`node scripts/build.mjs --pages\`. Confira o deploy no GitHub Actions e teste a página, os catálogos e o PDF no endereço oficial.
 
 ## 1. Identidade e Posicionamento
@@ -140,7 +134,7 @@ Leia este arquivo primeiro. Ele resume o estado atual do projeto em frases curta
 | **Sincronizar TUDO (GitHub + Certificados + Site + Currículo PDF + Memória)** | \`npm run content:automate\` | Busca repositórios novos no GitHub, lê PDFs novos em \`curriculo/06-certificados/\`, pontua por IA/Dados, atualiza o painel, sincroniza o Top 8 no site e Top 6 no currículo, gera o PDF e atualiza a memória. |
 | **Apenas buscar novos repositórios no GitHub** | \`npm run sync:github\` | Consulta a API do GitHub (\`dudsstar16\`), verifica evidências do README (problema, dados, método, validação, resultado, execução) e adiciona/atualiza em \`data/projects.json\`. |
 | **Apenas ler novos certificados PDF salvos na pasta** | \`npm run sync:certificates\` | Extrai instituição, data e carga horária dos PDFs em \`curriculo/06-certificados/\` e registra em \`data/certificates.json\`. |
-| **Filtrar e classificar destaques de IA & Dados** | \`npm run curate:content\` | Avalia pontuação nos 7 pilares de IA/Dados, aprova certificados elegíveis (score >= 5 e >= 4h), ordena por relevância e seleciona os visíveis no site. |
+| **Filtrar e classificar destaques de IA & Dados** | \`npm run curate:content\` | Avalia evidências e aderência sem modificar a seleção editorial; o workflow prepara propostas para revisão. |
 | **Atualizar painel de carreira e correlação** | \`npm run career:review\` | Recalcula a correlação entre projetos, certificados e pilares profissionais em \`curriculo/04-revisao/painel-profissional.md\`. |
 | **Atualizar currículo (Markdown + HTML + PDF 2 páginas)** | \`npm run resume:sync && npm run resume:render\` | Injeta o Top 6 de certificados de IA/Dados no currículo e exporta \`public/documents/curriculo-eduarda-reis.pdf\`. |
 | **Registrar nota curta na memória local** | \`npm run memory:log -- --note "Resumo curto"\` | Registra no histórico documental (\`memoria/historico-ajustes.md\`) o que foi feito e melhorado. |
@@ -174,8 +168,8 @@ ${certLines}
 
 ## 8. Como Manter Site e Currículo Sempre Atualizados Automaticamente
 
-1. **Na nuvem (GitHub Actions — já ativo):** O workflow \`.github/workflows/sync-portfolio-content.yml\` roda toda **segunda-feira às 12:30 UTC**, além de rodar automaticamente sempre que um PDF novo é enviado para \`curriculo/06-certificados/\`. Ele executa \`npm run content:automate\` e faz o commit das atualizações no repositório.
-2. **No computador local (Tarefa agendada do Windows):** Execute uma vez no PowerShell \`powershell -ExecutionPolicy Bypass -File .\\automation\\install-certificate-task.ps1\`. Ele monitora a pasta \`curriculo/06-certificados/\` a cada 30 minutos e no login.
+1. **Na nuvem (GitHub Actions — já ativo):** O workflow \`.github/workflows/sync-portfolio-content.yml\` roda **diariamente às 12:37 UTC**, além de rodar automaticamente sempre que um PDF novo é enviado para \`curriculo/06-certificados/\`. Ele registra candidatos e prepara PR ou issue quando recomenda uma substituição.
+2. **No computador local (Tarefa agendada do Windows):** Execute uma vez no PowerShell \`powershell -ExecutionPolicy Bypass -File .\\automation\\install-certificate-task.ps1\`. A tarefa verifica a pasta \`curriculo/06-certificados/\` a cada 30 minutos e no login e envia somente PDFs novos ao repositório.
 3. **Manualmente a qualquer momento:** Rode \`npm run content:automate && npm run check\`.
 `;
 }

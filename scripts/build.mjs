@@ -2,35 +2,55 @@ import { mkdir, mkdtemp, readFile, readdir, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { dirname, join } from "node:path";
 
-const [page, resume, hosting, projectsJson, certificatesJson] = await Promise.all([
+const [page, resume, hosting, projectsJson, certificatesJson, careerJson] = await Promise.all([
   readFile("index.html", "utf8"),
   readFile("public/documents/curriculo-eduarda-reis.pdf"),
   readFile(".openai/hosting.json", "utf8"),
   readFile("data/projects.json", "utf8"),
   readFile("data/certificates.json", "utf8"),
+  readFile("data/career-profile.json", "utf8"),
 ]);
 
 const projects = JSON.parse(projectsJson).projects ?? [];
-const publicProjectsJson = JSON.stringify({ projects: projects
-  .filter(project => project.status === "published")
+const { selectionPolicy } = JSON.parse(careerJson);
+const publicProjects = projects.filter(project => project.status === "published")
+  .sort((a, b) => a.displayOrder - b.displayOrder).slice(0, selectionPolicy.portfolioProjectLimit);
+const publicProjectsJson = JSON.stringify({ projects: publicProjects
   .map(({ id, title, category, categoryLabel, technologies, url, summary, linkLabel, image, imageAlt, status, displayOrder, presentation }) =>
     ({ id, title, category, categoryLabel, technologies, url, summary, linkLabel, image, imageAlt, status, displayOrder, presentation }))
 });
 const publicCertificatesJson = JSON.stringify({ certificates: (JSON.parse(certificatesJson).certificates ?? [])
-  .filter(certificate => certificate.status === "published" && certificate.curation?.siteVisible !== false)
+  .filter(certificate => certificate.status === "published" && certificate.curation?.siteVisible === true)
   .sort((a, b) => a.displayOrder - b.displayOrder)
-  .slice(0, 8)
-  .map(({ id, title, issuer, date, displayDate, status, displayOrder }) =>
-    ({ id, title, issuer, date, displayDate, status, displayOrder }))
+  .slice(0, selectionPolicy.siteCertificateLimit)
+  .map(({ id, title, issuer, date, displayDate, durationHours, status, displayOrder }) =>
+    ({ id, title, issuer, date, displayDate, durationHours, status, displayOrder }))
 });
 const resumeRevision = createHash("sha256").update(resume).digest("hex").slice(0, 12);
-const renderedPage = page.replaceAll(
+const escape = value => String(value).replace(/[&<>"']/g, char => ({
+  "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+})[char]);
+const caseFallback = publicProjects.filter(project => project.presentation?.featured)
+  .sort((a, b) => a.presentation.featuredOrder - b.presentation.featuredOrder).map(project =>
+    `<article class="project" id="project-${escape(project.id)}"><p class="project-label">${escape(project.categoryLabel)}</p><h3>${escape(project.title)}</h3><p>${escape(project.summary)}</p><a class="project-link" href="${escape(project.url)}">${escape(project.linkLabel)}</a></article>`
+  ).join("\n          ");
+const archiveFallback = publicProjects.filter(project => !project.presentation?.featured).map(project =>
+  `<li><a href="${escape(project.url)}">${escape(project.title)}</a></li>`
+).join("\n              ");
+const certFallback = JSON.parse(publicCertificatesJson).certificates.map(item =>
+  `<article class="cert-item"><strong>${escape(item.title)}</strong><span>${escape(item.issuer)} · <time datetime="${escape(item.date)}">${escape(item.displayDate)}</time>${item.durationHours ? ` · ${item.durationHours} h` : ""}</span></article>`
+).join("\n");
+const renderedPage = page
+  .replace(/<!-- featured-fallback:start -->[\s\S]*?<!-- featured-fallback:end -->/, () => caseFallback)
+  .replace(/<!-- archive-fallback:start -->[\s\S]*?<!-- archive-fallback:end -->/, () => archiveFallback)
+  .replace(/<!-- cert-fallback:start -->[\s\S]*?<!-- cert-fallback:end -->/, () => certFallback)
+  .replaceAll(
   "./public/documents/curriculo-eduarda-reis.pdf",
   `./public/documents/curriculo-eduarda-reis.pdf?v=${resumeRevision}`,
 );
 const projectImageEntries = await Promise.all(
-  projects
-    .filter(project => project.status === "published" && project.image)
+  publicProjects
+    .filter(project => project.image)
     .map(async project => {
       const assetPath = project.image.replace(/^\.?\//, "");
       const extension = assetPath.split(".").pop()?.toLowerCase();

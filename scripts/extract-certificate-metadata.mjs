@@ -99,7 +99,8 @@ export async function extractCertificateMetadata(filePath, filename = path.basen
   const titleEvidence = titleTokens.length
     ? titleTokens.filter(token => normalized.includes(token)).length >= Math.min(2, titleTokens.length)
     : false;
-  const date = isoDateFromText(text) ?? isoDateFromPdfCreationDate(pdfInfo?.CreationDate);
+  const textDate = isoDateFromText(text);
+  const date = textDate ?? isoDateFromPdfCreationDate(pdfInfo?.CreationDate);
 
   await task.destroy();
   return {
@@ -110,6 +111,10 @@ export async function extractCertificateMetadata(filePath, filename = path.basen
     evidence: {
       textExtracted: Boolean(text),
       titleEvidence,
+      titleInText: titleTokens.length > 0 && titleTokens.every(token => normalize(text).split(" ").includes(token)),
+      dateInText: Boolean(textDate),
+      issuerInText: issuerFromText(text) === issuerFromText(text, filename, pdfInfo) && Boolean(issuerFromText(text)),
+      holderInText: /\beduarda\b.*\breis\b/.test(normalize(text)),
       sourcePages: pages.length,
       checkedAt: new Date().toISOString()
     }

@@ -89,19 +89,19 @@ if (!Array.isArray(projectCatalog?.projects) || !projectCatalog.projects.length)
     if (project.presentation?.featured) {
       const { caseStudy, featuredOrder } = project.presentation;
       featuredOrders.push(featuredOrder);
-      if (project.status !== "published" || !["challenge", "approach", "deliverables"].every(field => typeof caseStudy?.[field] === "string" && caseStudy[field].trim())) {
+      if (project.status !== "published" || !project.presentation.resumeSummary?.trim() || !["challenge", "approach", "deliverables"].every(field => typeof caseStudy?.[field] === "string" && caseStudy[field].trim())) {
         failures.push(`Case destacado incompleto: ${project.id}.`);
       }
     }
   }
-  if (featuredOrders.sort().join(",") !== "1,2,3") failures.push("Defina três cases com ordem única de 1 a 3.");
+  if (featuredOrders.sort().join(",") !== "1,2,3,4") failures.push("Defina quatro cases com ordem única de 1 a 4.");
 }
 
 if (!page.includes('id="projects"') || !page.includes('id="certificate-grid"')) {
   failures.push("index.html deve conter os destinos de renderização dos catálogos.");
 }
 
-if (!client.includes("certificate.curation?.siteVisible !== false")) {
+if (!client.includes('certificate.status === "published" && certificate.curation?.siteVisible !== false')) {
   failures.push("O site deve respeitar a seleção curada de certificados.");
 }
 if (!["dudsstar16/data-ai-portfolio", "memoria/contexto-rapido.md", "memoria/historico-ajustes.md", "controle-execucao-eficiente"].every(reference => instructions.includes(reference))) {

@@ -58,26 +58,27 @@ Analista de Dados I com experiência em Business Intelligence, qualidade de dado
 
 ## Projetos selecionados
 
-### Relatórios de Faturamento com Python
-**Python, Pandas, OpenPyXL, PyAutoGUI** · [Código](https://github.com/dudsstar16/automacao-relatorios-faturamento-python)
-
-- Automatizei 4 etapas de extração, análise, consolidação e envio de um relatório diário, reduzindo o processo de 30 minutos para menos de 5 minutos e poupando cerca de 25 minutos por execução.
-
+<!-- projects:start -->
 ### Portfólio de Dashboards em Power BI
-**Power BI, DAX, Power Query, KPIs** · [Dashboards](https://sites.google.com/view/portflioeduardareis/in%C3%ADcio)
+**Power BI, DAX, Power Query, KPIs** · [Explorar dashboards](https://sites.google.com/view/portflioeduardareis/in%C3%ADcio)
 
-- Desenvolvi mais de 10 dashboards interativos com dados de arquivos CSV, Excel e JSON e de bancos de dados para analisar indicadores por período, região, produto ou canal.
+Mais de 10 dashboards interativos em Power BI para analisar indicadores por período, região, produto ou canal.
 
-### Horizon 2012 — Laboratório de Dados
-**Python, CSV, QA, Dashboards** · [Projeto](https://github.com/dudsstar16/data-horizon-lab-DIO)
+### Relatórios de Faturamento com Python
+**Python, Pandas, OpenPyXL, PyAutoGUI** · [Ver código](https://github.com/dudsstar16/automacao-relatorios-faturamento-python)
 
-- Documentei e validei 4 regras de qualidade sobre mais de 300 registros, gerando uma base limpa e confiável para dashboard e análises reprodutíveis.
+Automação de quatro etapas do relatório diário de faturamento, com redução de 30 minutos para menos de 5 minutos por execução.
 
-### SyntonIA — Agente de recomendação musical
-**TypeScript, Next.js, OpenAI API, Spotify API, D1, testes automatizados** · [Código](https://github.com/Lucas-AV/SyntonIA)
+### Desafio Primora — ETL, Qualidade de Dados e API
+**Python, ETL, Qualidade de Dados, API REST** · [Ver repositório](https://github.com/dudsstar16/desafio-primora)
 
-- Desenvolvo um agente conversacional de recomendação musical com interpretação híbrida: regras determinísticas para casos simples e IA opcional, mediante consentimento, para mensagens ambíguas.
-- Implementei saída JSON estruturada, fallback local, fila de revisão humana e tratamento de falhas para preservar a confiabilidade da recomendação.
+Projeto em equipe com ETL em Python, regras de qualidade, auditoria das transformações, PostgreSQL e disponibilização dos dados via API REST.
+
+### BSBora — Planejador com Multiagentes de IA e Busca Vetorial
+**Python, SQL, Agentes de IA, LLMs** · [Ver repositório](https://github.com/aleesousa/BsBora)
+
+Contribuição em Ciência de Dados em um protótipo colaborativo que combina catálogo, busca vetorial e agentes para recomendar roteiros no DF.
+<!-- projects:end -->
 
 ## Formação
 
@@ -92,5 +93,8 @@ Analista de Dados I com experiência em Business Intelligence, qualidade de dado
 ## Cursos e certificações selecionados
 
 <!-- certificates:start -->
-Introdução à Análise de Dados - Microsoft Power BI · Consultas SQL com Microsoft Copilot · AI Reports com Excel, GPT Agents e Claude · Insights do feedback de clientes bancários · Formação Power BI · Administrando Banco de Dados
+- Formação Power BI · Alura
+- Cálculos com DAX · Alura
+- ETL no Power Query · Alura
+- Administrando Banco de Dados · Fundação Bradesco
 <!-- certificates:end -->

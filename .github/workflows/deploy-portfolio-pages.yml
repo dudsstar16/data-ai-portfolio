@@ -4,10 +4,6 @@ on:
   workflow_dispatch:
   push:
     branches: [master]
-  workflow_run:
-    workflows: [Atualizar conteúdo profissional]
-    branches: [master]
-    types: [completed]
 
 permissions:
   contents: read
@@ -18,7 +14,7 @@ concurrency:
 
 jobs:
   build:
-    if: github.ref == 'refs/heads/master' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
+    if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

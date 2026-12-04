@@ -1,104 +1,147 @@
 import { readFile, writeFile } from "node:fs/promises";
-import { isRecognizedIssuer, scoreItem } from "./lib/content-curation.mjs";
+import { fingerprint, isRecognizedIssuer, normalize, scoreItem } from "./lib/content-curation.mjs";
 
-const dryRun = process.argv.includes("--dry-run");
-const profile = JSON.parse(await readFile("data/career-profile.json", "utf8"));
-const certificateCatalog = JSON.parse(await readFile("data/certificates.json", "utf8"));
-const projectCatalog = JSON.parse(await readFile("data/projects.json", "utf8"));
-const now = new Date().toISOString();
+const [profile, projects, certificates] = await Promise.all(
+  ["career-profile", "projects", "certificates"].map(name => readFile(`data/${name}.json`, "utf8").then(JSON.parse))
+);
+const args = process.argv.slice(2);
+const dryRun = args.includes("--dry-run");
+const apply = args.includes("--apply-proposal");
+const proposalFile = args.find(arg => arg.startsWith("--proposal="))?.slice("--proposal=".length);
+const assess = item => scoreItem(item, profile.competencyPillars);
+const blocked = item => /\b(?:resia|unb|residencia)\b/.test(normalize([item.title, item.summary, item.issuer, item.sourceFile].join(" ")));
+const byId = (a, b) => a.id.localeCompare(b.id);
+const projectScore = item => assess(item).score;
+const isCredential = item => /^(?:microsoft certified|google cloud certified|aws certified|certificacao profissional)\b/.test(normalize(item.title));
+const certificateRank = (a, b) => Number(isCredential(b)) - Number(isCredential(a)) ||
+  projectScore(b) - projectScore(a) || (b.durationHours ?? 0) - (a.durationHours ?? 0);
 
-function curation(previous, decision, confidence, reasons) {
-  const sameDecision = previous && previous.decision === decision && previous.confidence === confidence &&
-    previous.reviewer === "rules-v1" && JSON.stringify(previous.reasons) === JSON.stringify(reasons);
-  if (sameDecision) return previous;
-  return { decision, confidence, reasons, reviewer: "rules-v1", reviewedAt: now, ...(previous?.siteVisible !== undefined ? { siteVisible: previous.siteVisible } : {}) };
-}
-
-let changed = 0;
-
-for (const certificate of certificateCatalog.certificates) {
-  const assessment = scoreItem(certificate, profile.competencyPillars);
-  const evidence = certificate.automation?.evidence;
-  const hasCoreMetadata = Boolean(certificate.title && certificate.issuer && certificate.date);
-  const metadataComplete = Boolean(hasCoreMetadata && ((evidence?.textExtracted && evidence?.titleEvidence) || certificate.curation?.reviewer === "human" || certificate.durationHours != null));
-  const eligible = certificate.status === "review" &&
-    metadataComplete &&
-    isRecognizedIssuer(certificate.issuer) &&
-    assessment.score >= 5 &&
-    (certificate.durationHours >= 4 || /certified|certifica[cç][aã]o profissional|associate|forma[cç][aã]o/i.test(certificate.title));
-  const next = certificate.status === "published" && !hasCoreMetadata
-    ? curation(certificate.curation, "maintain-published-evidence-pending", "medium", ["published certificate retained; evidence extraction is pending"])
-    : certificate.status === "published"
-      ? curation(certificate.curation, "publish-site-and-resume", "high", ["PDF metadata confirmed", "data-career alignment", "eligible duration or professional credential"])
-      : eligible
-        ? curation(certificate.curation, "publish-site-and-resume", "high", ["PDF metadata confirmed", "data-career alignment", "eligible duration or professional credential"])
-        : curation(certificate.curation,
-          hasCoreMetadata ? "review-or-keep-complementary" : "hold-missing-evidence",
-          hasCoreMetadata ? "medium" : "low",
-          [
-            !hasCoreMetadata && "metadados ou título ainda não confirmados no PDF",
-            assessment.score < 5 && "aderência insuficiente aos pilares prioritários",
-            certificate.durationHours != null && certificate.durationHours < 4 && "curso introdutório com menos de 4 horas",
-          ].filter(Boolean)
-        );
-  if (eligible) {
-    certificate.status = "published";
-  }
-  if (JSON.stringify(certificate.curation) !== JSON.stringify(next)) {
-    certificate.curation = next;
-    changed += 1;
-  }
-}
-
-const rankedPublishedCertificates = certificateCatalog.certificates
-  .filter(item => item.status === "published")
-  .map(item => ({ item, assessment: scoreItem(item, profile.competencyPillars) }))
-  .sort((left, right) =>
-    right.assessment.score - left.assessment.score ||
-    (right.item.durationHours ?? 0) - (left.item.durationHours ?? 0) ||
-    (left.item.displayOrder ?? Number.MAX_SAFE_INTEGER) - (right.item.displayOrder ?? Number.MAX_SAFE_INTEGER) ||
-    left.item.title.localeCompare(right.item.title, "pt-BR")
-  );
-const visibleCertificates = rankedPublishedCertificates.slice(0, profile.selectionPolicy.siteCertificateLimit);
-const visibleIds = new Set(visibleCertificates.map(entry => entry.item.id));
-for (const [index, { item: certificate }] of rankedPublishedCertificates.entries()) {
-  const siteVisible = visibleIds.has(certificate.id);
-  const nextOrder = index + 1;
-  if (certificate.displayOrder !== nextOrder) {
-    certificate.displayOrder = nextOrder;
-    changed += 1;
-  }
-  if (certificate.curation?.siteVisible !== siteVisible) {
-    certificate.curation = { ...certificate.curation, siteVisible };
-    changed += 1;
-  }
-}
-
-for (const project of projectCatalog.projects) {
-  const assessment = scoreItem(project, profile.competencyPillars);
-  const autoCandidate = project.status === "review" && project.automation?.discoveredBy === "github-sync-v2";
+for (const item of projects.projects.filter(item => item.status === "review")) {
+  const assessment = assess(item);
   const reasons = [
-    assessment.score < 8 && "aderência abaixo da pontuação mínima",
-    assessment.pillars.length < 2 && "menos de dois pilares de competência identificados",
-    profile.selectionPolicy.portfolioProjectLimit <= projectCatalog.projects.filter(item => item.status === "published").length && "limite de projetos publicados já ocupado",
-    !project.github?.readmeEvidence?.complete && "README ainda não demonstra problema, dados, método, validação, resultado e execução"
+    !item.github?.readmeEvidence?.complete && "README precisa demonstrar problema, dados, método, validação, resultado e execução",
+    !item.github?.readmeEvidence?.caseStudy && "o README precisa de resumos de problema, abordagem e entrega prontos para revisão",
+    (assessment.score < 8 || assessment.pillars.length < 2) && "aderência insuficiente às competências do portfólio",
+    blocked(item) && "a descrição menciona uma afiliação retirada do portfólio"
   ].filter(Boolean);
-  const next = curation(project.curation,
-    autoCandidate && !reasons.length ? "publish-site" : autoCandidate ? "review-replacement-or-evidence" : "maintain-current-decision",
-    autoCandidate && !reasons.length ? "high" : autoCandidate ? "medium" : "n/a",
-    reasons.length ? reasons : ["projeto publicado ou ainda não originado pela automação v2"]
-  );
-  if (JSON.stringify(project.curation) !== JSON.stringify(next)) {
-    project.curation = next;
-    changed += 1;
+  record(item, reasons);
+}
+
+for (const item of certificates.certificates.filter(item => item.status === "review")) {
+  const evidence = item.automation?.evidence;
+  const reasons = [
+    !(item.title && item.issuer && item.date && evidence?.titleInText && evidence?.dateInText &&
+      evidence?.issuerInText && evidence?.holderInText) && "confirme título, emissor, data e titular no PDF",
+    !isRecognizedIssuer(item.issuer) && "emissor precisa de verificação",
+    projectScore(item) < 5 && "aderência insuficiente às competências do portfólio",
+    !isCredential(item) && !(item.durationHours >= 4) && "carga horária abaixo de 4 h ou sem comprovação",
+    blocked(item) && "o certificado menciona uma afiliação retirada do portfólio",
+    certificates.certificates.some(other => other.id !== item.id && other.status === "published" &&
+      normalize(other.title) === normalize(item.title) && normalize(other.issuer) === normalize(item.issuer)) && "formação equivalente já catalogada"
+  ].filter(Boolean);
+  record(item, reasons);
+}
+
+function record(item, reasons) {
+  if (item.curation?.reviewer === "human") return;
+  const decision = reasons.length ? "review-evidence" : "eligible-for-proposal";
+  if (item.curation?.decision === decision && JSON.stringify(item.curation.reasons) === JSON.stringify(reasons)) return;
+  item.curation = { decision, confidence: reasons.length ? "medium" : "high", reasons, reviewer: "rules-v1", reviewedAt: new Date().toISOString() };
+}
+
+const candidate = item => item.status === "review" && item.curation?.decision === "eligible-for-proposal";
+const sharesPillar = (left, right) => {
+  const projectPillars = {
+    "business-intelligence": "bi",
+    automation: "python-automation",
+    "data-engineering": "data-quality-etl",
+    "data-and-ai": "applied-ai"
+  };
+  const strongest = projectPillars[right.category] ?? assess(right).pillars[0];
+  return strongest && assess(left).pillars.includes(strongest);
+};
+const featured = projects.projects.filter(item => item.status === "published" && item.presentation?.featured);
+const visible = certificates.certificates.filter(item => item.status === "published" && item.curation?.siteVisible === true);
+const proposals = [];
+
+function propose(kind, entrants, incumbents, improves) {
+  for (const incoming of entrants) {
+    const outgoing = incumbents.find(item => sharesPillar(incoming, item) && improves(incoming, item));
+    if (!outgoing) continue;
+    proposals.push({ kind, incoming: incoming.id, outgoing: outgoing.id });
+    break;
   }
 }
 
-if (!dryRun && changed) {
-  await Promise.all([
-    writeFile("data/certificates.json", `${JSON.stringify(certificateCatalog, null, 2)}\n`),
-    writeFile("data/projects.json", `${JSON.stringify(projectCatalog, null, 2)}\n`)
-  ]);
+propose("project",
+  projects.projects.filter(candidate).sort((a, b) => projectScore(b) - projectScore(a) || byId(a, b)),
+  [...featured].sort((a, b) => b.presentation.featuredOrder - a.presentation.featuredOrder),
+  (a, b) => projectScore(a) >= projectScore(b) + 3);
+propose("certificate",
+  certificates.certificates.filter(candidate).sort((a, b) => certificateRank(a, b) || byId(a, b)),
+  [...visible].sort((a, b) => b.displayOrder - a.displayOrder),
+  (a, b) => certificateRank(a, b) < 0);
+
+function find(kind, id) {
+  return (kind === "project" ? projects.projects : certificates.certificates).find(item => item.id === id);
 }
 
-console.log(`${dryRun ? "Simulação" : "Curadoria"}: ${changed} decisão(ões) atualizada(s).`);
+const archive = projects.projects.filter(item => item.status === "published" && !item.presentation?.featured)
+  .sort((a, b) => b.displayOrder - a.displayOrder);
+const full = featured.length + archive.length >= profile.selectionPolicy.portfolioProjectLimit;
+const descriptions = proposals.map(({ kind, incoming, outgoing }) => {
+  const next = find(kind, incoming);
+  const previous = find(kind, outgoing);
+  const detail = kind === "project"
+    ? `Evidências no README (6/6), aderência ${projectScore(next)} contra ${projectScore(previous)}. ${next.url}`
+    : `${next.issuer}, ${next.durationHours == null ? "credencial profissional" : `${next.durationHours} h`}, ${next.date}. PDF conferido pelo extrator.`;
+  return `- **${next.title}** no lugar de **${previous.title}**. ${detail}`;
+});
+
+if (proposals.some(item => item.kind === "project") && full && archive.length) {
+  descriptions.push(`- O case substituído vai para Mais projetos. **${archive[0].title}** volta ao catálogo de revisão para respeitar o limite de projetos públicos.`);
+}
+
+const signature = proposals.length ? fingerprint(JSON.stringify(proposals)) : "";
+if (proposalFile) await writeFile(proposalFile, JSON.stringify({ signature, descriptions, proposals }, null, 2));
+
+if (apply) {
+  for (const { kind, incoming, outgoing } of proposals) {
+    const next = find(kind, incoming);
+    const previous = find(kind, outgoing);
+    next.status = "published";
+    if (kind === "project") {
+      const caseStudy = next.github.readmeEvidence.caseStudy;
+      next.presentation = { ...previous.presentation, caseStudy, resumeSummary: caseStudy.deliverables };
+      next.displayOrder = previous.displayOrder;
+      next.category = previous.category;
+      next.categoryLabel = previous.categoryLabel;
+      next.summary = caseStudy.deliverables;
+      delete previous.presentation;
+      previous.displayOrder = full && archive.length ? archive[0].displayOrder :
+        Math.max(...projects.projects.map(item => item.displayOrder ?? 0)) + 1;
+      if (full && archive.length) {
+        archive[0].status = "review";
+        archive[0].displayOrder = null;
+        archive[0].curation = { decision: "archive-slot-replaced", confidence: "high", reasons: ["substituição no lote de curadoria"], reviewer: "human" };
+      }
+    } else {
+      next.displayOrder = previous.displayOrder;
+      next.curation.siteVisible = true;
+      if (previous.curation.resumeOrder != null) next.curation.resumeOrder = previous.curation.resumeOrder;
+      previous.curation.siteVisible = false;
+      delete previous.curation.resumeOrder;
+      previous.displayOrder = null;
+    }
+    next.curation.decision = "curated-selection";
+    next.curation.reasons = [`substituição proposta para ${outgoing}`];
+  }
+}
+
+if (!dryRun) {
+  for (const [path, data] of [["data/projects.json", projects], ["data/certificates.json", certificates]]) {
+    const content = `${JSON.stringify(data, null, 2)}\n`;
+    if ((await readFile(path, "utf8")).replace(/\r\n/g, "\n") !== content) await writeFile(path, content);
+  }
+}
+console.log(proposals.length ? descriptions.join("\n") : "Nenhuma substituição recomendada.");

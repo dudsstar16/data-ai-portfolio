@@ -43,14 +43,14 @@ Pontuação é uma heurística transparente de aderência aos pilares; não repr
 
 | ID estável | Status | Aderência | Pilares identificados | Decisão sugerida |
 | --- | --- | ---: | --- | --- |
-| `banco-em-escuta` | published | 11 | Power BI e visualização, Análise e estatística, Negócio e comunicação | manter em destaque |
-| `dados-ia-decisoes-humanas` | published | 11 | Power BI e visualização, ETL e qualidade de dados, IA aplicada e agentes | manter em destaque |
 | `bsbora-ai-planner` | published | 11 | SQL e modelagem de dados, Python e automação, IA aplicada e agentes | manter em destaque |
+| `banco-em-escuta` | published | 11 | Power BI e visualização, Análise e estatística, Negócio e comunicação | reavaliar espaço |
+| `dados-ia-decisoes-humanas` | published | 11 | Power BI e visualização, ETL e qualidade de dados, IA aplicada e agentes | reavaliar espaço |
 | `power-bi-dashboard-portfolio` | published | 9 | Power BI e visualização, ETL e qualidade de dados | manter em destaque |
-| `horizon-2012-data-lab` | published | 9 | Power BI e visualização, Python e automação | manter em destaque |
-| `syntonia-spotify-agent` | published | 9 | Python e automação, Análise e estatística, IA aplicada e agentes | manter em destaque |
+| `horizon-2012-data-lab` | published | 9 | Power BI e visualização, Python e automação | reavaliar espaço |
+| `syntonia-spotify-agent` | published | 9 | Python e automação, Análise e estatística, IA aplicada e agentes | reavaliar espaço |
 | `desafio-primora` | published | 8 | ETL e qualidade de dados, Python e automação | manter em destaque |
-| `pokemon-tcg-data-modeling` | published | 5 | SQL e modelagem de dados | manter em destaque |
+| `pokemon-tcg-data-modeling` | published | 5 | SQL e modelagem de dados | reavaliar espaço |
 | `report-automation` | published | 4 | Python e automação | manter em destaque |
 | `miniguia-python-notebooklm` | review | 7 | Python e automação, Análise e estatística | desenvolver evidência antes de publicar |
 | `dio-customer-feedback-insights` | review | 6 | Análise e estatística, Negócio e comunicação | desenvolver evidência antes de publicar |
@@ -69,19 +69,19 @@ A tabela mostra a seleção sugerida, os publicados que perderam prioridade e os
 
 | ID estável | Status | Aderência | Pilares identificados | Decisão sugerida |
 | --- | --- | ---: | --- | --- |
-| `introducao-a-analise-de-dados-power-bi` | published | 8 | Power BI e visualização, Análise e estatística | selecionar |
-| `consultas-sql-com-copilot` | published | 7 | SQL e modelagem de dados, IA aplicada e agentes | selecionar |
-| `ai-reports-com-ecel-gpt-agents-e-claude` | published | 6 | ETL e qualidade de dados, IA aplicada e agentes | selecionar |
-| `insights-feedback-clientes-bancarios` | published | 6 | Análise e estatística, Negócio e comunicação | selecionar |
 | `curso-iniciante-de-bi` | published | 5 | Power BI e visualização | selecionar |
-| `administrando-banco-de-dados` | published | 5 | SQL e modelagem de dados | selecionar |
 | `calculos-com-dax` | published | 5 | Power BI e visualização | selecionar |
+| `etl-no-power-query` | published | 4 | ETL e qualidade de dados | selecionar |
+| `administrando-banco-de-dados` | published | 5 | SQL e modelagem de dados | selecionar |
 | `visualizacao-e-analise-no-power-bi` | published | 5 | Power BI e visualização | selecionar |
+| `introducao-a-analise-de-dados-power-bi` | published | 8 | Power BI e visualização, Análise e estatística | reduzir redundância no site |
+| `consultas-sql-com-copilot` | published | 7 | SQL e modelagem de dados, IA aplicada e agentes | reduzir redundância no site |
+| `ai-reports-com-ecel-gpt-agents-e-claude` | published | 6 | ETL e qualidade de dados, IA aplicada e agentes | reduzir redundância no site |
+| `insights-feedback-clientes-bancarios` | published | 6 | Análise e estatística, Negócio e comunicação | reduzir redundância no site |
 | `primeiro-dashboard-power-bi` | published | 5 | Power BI e visualização | reduzir redundância no site |
 | `banco-de-dados-relacionais` | published | 5 | SQL e modelagem de dados | reduzir redundância no site |
-| `etl-no-power-query` | published | 4 | ETL e qualidade de dados | reduzir redundância no site |
-| `processo-de-etl-com-excel-e-power-query` | published | 4 | ETL e qualidade de dados | reduzir redundância no site |
 | `arquivos-e-dados-externos-em-python` | published | 4 | Python e automação | reduzir redundância no site |
+| `processo-de-etl-com-excel-e-power-query` | published | 4 | ETL e qualidade de dados | reduzir redundância no site |
 | `fundamentos-de-ia` | published | 2 | IA aplicada e agentes | reduzir redundância no site |
 | `fundamentos-de-llm` | published | 2 | IA aplicada e agentes | reduzir redundância no site |
 | `introducao-a-engenharia-de-prompts` | published | 2 | IA aplicada e agentes | reduzir redundância no site |
@@ -93,7 +93,7 @@ A tabela mostra a seleção sugerida, os publicados que perderam prioridade e os
 
 1. Adicione PDFs em `curriculo/06-certificados/` ou mantenha os projetos públicos no GitHub.
 2. Rode `npm run content:sync` para descobrir itens e reconstruir este painel.
-3. Revise título, instituição, data, descrição, evidência e confidencialidade.
-4. Só então altere `status` para `published` e defina `displayOrder`.
+3. Revise título, instituição, data, descrição e evidência no PR ou na issue de curadoria.
+4. As seleções aprovadas são sincronizadas com o currículo e o site após o merge.
 
 O script nunca publica conteúdo, nunca altera o currículo e nunca decide sozinho em nome de Eduarda.

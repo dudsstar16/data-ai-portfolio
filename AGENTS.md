@@ -35,12 +35,12 @@ Em cada objetivo novo, use a skill [controle-execucao-eficiente](.agents/skills/
 ### Fluxo padrão de conteúdo
 
 1. Novo certificado: colocar o PDF em `curriculo/06-certificados/`; a tarefa local ou o workflow executa a análise.
-2. Novo projeto: publicar no GitHub; o workflow semanal descobre e pontua o repositório.
-3. Alta confiança: catálogo, site e seleção do currículo podem ser atualizados automaticamente dentro dos limites.
+2. Novo projeto: publicar no GitHub; o workflow diário descobre e avalia o repositório.
+3. O catálogo é atualizado automaticamente. O workflow propõe mudanças na vitrine e no currículo por PR ou issue.
 4. Falta de evidência, substituição ou promoção: manter em revisão e explicar a próxima ação.
 5. Antes de entregar: `npm run check` e `npm run build`.
 
-Limites atuais: 8 certificados visíveis no site, 6 no currículo e 6 projetos principais. Nunca edite `dist/` diretamente.
+Limites atuais: 8 certificados visíveis no site, 6 no currículo e 9 projetos, dos quais 4 são cases principais. Nunca edite `dist/` diretamente.
 
 ## Project Structure & Module Organization
 

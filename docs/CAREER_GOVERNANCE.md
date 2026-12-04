@@ -69,4 +69,4 @@ npm run content:sync
 npm run check
 ```
 
-`career:review` só lê os catálogos e gera o painel. `content:sync` também consulta os repositórios públicos no GitHub. A rotina semanal abre Pull Request para revisão e nunca publica na branch principal por conta própria.
+`career:review` só lê os catálogos e gera o painel. `content:sync` também consulta os repositórios públicos no GitHub. A rotina diária registra candidatos na branch principal e abre PR ou issue quando recomenda alterar os destaques. A seleção pública muda após aprovação e merge.

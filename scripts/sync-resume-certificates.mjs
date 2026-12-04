@@ -1,44 +1,62 @@
 import { readFile, writeFile } from "node:fs/promises";
-import { scoreItem } from "./lib/content-curation.mjs";
 
 const checkOnly = process.argv.includes("--check");
-const catalog = JSON.parse(await readFile("data/certificates.json", "utf8"));
-const profile = JSON.parse(await readFile("data/career-profile.json", "utf8"));
+const [catalog, projectCatalog, profile] = await Promise.all(
+  ["certificates", "projects", "career-profile"].map(name => readFile(`data/${name}.json`, "utf8").then(JSON.parse))
+);
+const certificates = catalog.certificates.filter(item => item.curation?.resumeOrder != null)
+  .sort((a, b) => a.curation.resumeOrder - b.curation.resumeOrder);
+const projects = projectCatalog.projects.filter(item => item.presentation?.featured)
+  .sort((a, b) => a.presentation.featuredOrder - b.presentation.featuredOrder);
 
-const selected = catalog.certificates
-  .filter(certificate => certificate.status === "published" && certificate.curation?.siteVisible !== false)
-  .map(certificate => ({ certificate, score: scoreItem(certificate, profile.competencyPillars).score }))
-  .sort((left, right) =>
-    right.score - left.score ||
-    (right.certificate.durationHours ?? 0) - (left.certificate.durationHours ?? 0) ||
-    (left.certificate.displayOrder ?? 999) - (right.certificate.displayOrder ?? 999) ||
-    left.certificate.title.localeCompare(right.certificate.title, "pt-BR")
-  )
-  .slice(0, profile.selectionPolicy.resumeCertificateLimit)
-  .map(entry => entry.certificate);
-
-if (!selected.length) throw new Error("Não há certificados publicados para o currículo.");
-const list = selected.map(certificate => certificate.title).join(" · ");
-
-function replaceMarkedSection(source, replacement, filePath) {
-  const pattern = /(<!-- certificates:start -->)([\s\S]*?)(<!-- certificates:end -->)/;
-  if (!pattern.test(source)) throw new Error(`Marcadores de certificados ausentes em ${filePath}.`);
-  return source.replace(pattern, `$1\n${replacement}\n$3`);
+if (!certificates.length || certificates.length > profile.selectionPolicy.resumeCertificateLimit ||
+    certificates.some((item, index) => item.status !== "published" || !item.curation.siteVisible || item.curation.resumeOrder !== index + 1)) {
+  throw new Error("Seleção de certificados do currículo inválida.");
 }
 
-const markdownPath = "curriculo/02-fonte/curriculo-analista-de-dados.md";
-const htmlPath = "curriculo/03-layout/curriculo-analista-de-dados.html";
-const [markdown, html] = await Promise.all([readFile(markdownPath, "utf8"), readFile(htmlPath, "utf8")]);
-const nextMarkdown = replaceMarkedSection(markdown, list, markdownPath);
-const nextHtml = replaceMarkedSection(html, `<p class="certification-list">${list}</p>`, htmlPath);
+const htmlEscape = value => String(value).replace(/[&<>"']/g, character => ({
+  "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+})[character]);
+const markdownEscape = value => String(value).replace(/[\\<>&`*_[\]#]/g, "\\$&").replace(/[\r\n]+/g, " ");
+const certificateLine = item => `${item.title} · ${item.issuer}`;
+const link = project => {
+  const url = new URL(project.url);
+  if (url.protocol !== "https:") throw new Error(`Link inválido para ${project.id}`);
+  return url.href.replaceAll("(", "%28").replaceAll(")", "%29");
+};
 
-if (checkOnly) {
-  const norm = s => String(s ?? "").replace(/\r\n/g, "\n");
-  if (norm(markdown) !== norm(nextMarkdown) || norm(html) !== norm(nextHtml)) {
-    throw new Error("Currículo fora de sincronia com os certificados selecionados. Rode: npm run resume:sync");
-  }
-  console.log("Currículo consistente com a seleção automatizada de certificados.");
-} else {
-  await Promise.all([writeFile(markdownPath, nextMarkdown), writeFile(htmlPath, nextHtml)]);
-  console.log(`Currículo sincronizado com ${selected.length} certificado(s) selecionado(s).`);
+const markdownProjects = projects.map(item => [
+  `### ${markdownEscape(item.title)}`,
+  `**${markdownEscape(item.technologies.slice(0, 4).join(", "))}** · [${markdownEscape(item.linkLabel)}](${link(item)})`,
+  "",
+  markdownEscape(item.presentation.resumeSummary)
+].join("\n")).join("\n\n");
+
+const htmlProjects = projects.map(item => [
+  '          <article class="project">',
+  `            <h3 class="project-name">${htmlEscape(item.title)}</h3>`,
+  `            <span class="project-kicker">${htmlEscape(item.technologies.slice(0, 4).join(" · "))}</span>`,
+  `            <p class="project-copy">${htmlEscape(item.presentation.resumeSummary)} <a class="project-link" href="${htmlEscape(link(item))}">${htmlEscape(item.linkLabel)}</a></p>`,
+  "          </article>"
+].join("\n")).join("\n\n");
+
+function replaceMarkedSection(source, section, replacement, filePath) {
+  const pattern = new RegExp(`(<!-- ${section}:start -->)[\\s\\S]*?(<!-- ${section}:end -->)`, "g");
+  if ([...source.matchAll(pattern)].length !== 1) throw new Error(`Marcadores inválidos em ${filePath}`);
+  return source.replace(pattern, (_, start, end) => `${start}\n${replacement}\n${end}`);
 }
+
+const targets = [
+  ["curriculo/02-fonte/curriculo-analista-de-dados.md", markdownProjects, certificates.map(item => `- ${markdownEscape(certificateLine(item))}`).join("\n")],
+  ["curriculo/03-layout/curriculo-analista-de-dados.html", htmlProjects, `<ul class="certification-list">${certificates.map(item => `<li>${htmlEscape(certificateLine(item))}</li>`).join("")}</ul>`]
+];
+
+for (const [file, projectsSection, certificatesSection] of targets) {
+  const original = await readFile(file, "utf8");
+  const normalized = original.replace(/\r\n/g, "\n");
+  let next = replaceMarkedSection(normalized, "projects", projectsSection, file);
+  next = replaceMarkedSection(next, "certificates", certificatesSection, file);
+  if (checkOnly && next !== normalized) throw new Error(`Seleção fora de sincronia em ${file}. Rode npm run resume:sync.`);
+  if (!checkOnly && next !== normalized) await writeFile(file, next);
+}
+console.log(`Currículo consistente com ${projects.length} projetos e ${certificates.length} certificados.`);
