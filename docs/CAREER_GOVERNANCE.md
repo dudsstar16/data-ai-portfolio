@@ -25,7 +25,7 @@ PDF novo ou repositório público
 
 ## Endereços oficiais
 
-O endereço principal do currículo e portfólio é `https://eduarda-reis-data-ai.eduardareis1616.chatgpt.site/`. O Google Sites `https://sites.google.com/view/portflioeduardareis/início` é somente a vitrine interativa dos dashboards; não é a hospedagem principal nem deve ser tratado como destino de deploy.
+O endereço principal do currículo e portfólio é `https://dudsstar16.github.io/data-ai-portfolio/`. O Google Sites `https://sites.google.com/view/portflioeduardareis/início` é somente a vitrine interativa dos dashboards; não é a hospedagem principal nem deve ser tratado como destino de deploy.
 
 ## Fontes de conhecimento
 

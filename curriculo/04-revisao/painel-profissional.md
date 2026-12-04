@@ -6,8 +6,8 @@ Relatório determinístico para apoiar decisões humanas. Ele usa somente os met
 
 | Campo | Valor |
 | --- | --- |
-| Cargo-alvo | Analista de Dados Júnior |
-| Posicionamento | Analista de Dados \| Power BI, SQL e Python \| Automação e Agentes de IA |
+| Cargo-alvo | Analista de Dados I |
+| Posicionamento | Analista de Dados I \| Business Intelligence, SQL e Python \| Automação e IA aplicada |
 | Transição | Analista de Dados I, efetiva desde 2026-09-10 |
 | Estado da transição | confirmed — confirmação registrada |
 

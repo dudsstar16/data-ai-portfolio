@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "target": {
     "role": "Analista de Dados",
-    "level": "Júnior",
-    "positioning": "Analista de Dados | Power BI, SQL e Python | Automação e Agentes de IA"
+    "level": "I",
+    "positioning": "Analista de Dados I | Business Intelligence, SQL e Python | Automação e IA aplicada"
   },
   "links": {
-    "primaryPortfolio": "https://eduarda-reis-data-ai.eduardareis1616.chatgpt.site/",
+    "primaryPortfolio": "https://dudsstar16.github.io/data-ai-portfolio/",
     "dashboardShowcase": "https://sites.google.com/view/portflioeduardareis/início",
     "github": "https://github.com/dudsstar16",
     "linkedin": "https://www.linkedin.com/in/eduarda-reis-95b95624a/"
@@ -83,5 +83,5 @@
       "url": "https://grow.google/certificates/data-analytics/"
     }
   ],
-  "lastReviewed": "2026-09-10"
+  "lastReviewed": "2026-12-04"
 }

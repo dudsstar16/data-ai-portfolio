@@ -11,7 +11,7 @@ Leia este arquivo primeiro. Ele resume o estado atual do projeto em frases curta
 ## 1. Identidade e Posicionamento
 
 - **Profissional:** Eduarda Reis — Analista de Dados I (Insi / atuação na CNP Seguros Holding, desde 2026-09-10).
-- **Alvo e foco:** Analista de Dados Júnior | Analista de Dados | Power BI, SQL e Python | Automação e Agentes de IA.
+- **Alvo e foco:** Analista de Dados I | Analista de Dados I | Business Intelligence, SQL e Python | Automação e IA aplicada.
 - **Métricas-chave no site:** 27M+ linhas no BRB; 12 dashboards em Power BI; relatórios de 1–2h para <5min; 3 anos em Londres (inglês fluente).
 
 ## 2. Fluxo Geral de Comandos por Ação (Guia Rápido)

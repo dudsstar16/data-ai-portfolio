@@ -21,12 +21,12 @@ Leia este documento antes de propor ou executar mudanças. Para detalhes operaci
 - Nome: **Eduarda Reis**.
 - Pronomes: **ela/dela**.
 - Localização: **Brasília, Distrito Federal, Brasil**.
-- Posicionamento principal: **Analista de Dados | Power BI, SQL e Python | Automação e Agentes de IA**.
-- Nível de carreira: **Analista de Dados Júnior**.
+- Posicionamento principal: **Analista de Dados I | Business Intelligence, SQL e Python | Automação e IA aplicada**.
+- Nível de carreira: **Analista de Dados I**.
 - Cargo atual confirmado: **Analista de Dados I — Insi**, desde **10/09/2026**, com atuação terceirizada na mesma equipe da **CNP Seguros Holding**, na área de Dados e Relacionamento com o Cliente.
 - Idiomas: português nativo e inglês fluente, com três anos de vivência em Londres.
 - Formação concluída: Tecnologia em Análise e Desenvolvimento de Sistemas, Universidade Católica de Brasília, 08/2022 a 12/2024.
-- Formação complementar: Residência em Inteligência Artificial na Universidade de Brasília, iniciada em 17/08/2026; Formação Back-End em Python no IFB/Bolsa Futuro Digital, em andamento desde 13/05/2026 (aulas teóricas até a primeira semana de dezembro de 2026, seguidas de cerca de 6 meses de residência em empresas; término previsto 06/2027).
+- Formação complementar: Formação Back-End em Python no IFB/Bolsa Futuro Digital, em andamento desde 13/05/2026 (aulas teóricas até a primeira semana de dezembro de 2026, seguidas de cerca de 6 meses de prática em empresas; término previsto 06/2027).
 
 ### Proposta de valor
 
@@ -81,7 +81,7 @@ O objetivo é apresentar Eduarda a recrutadores e equipes de Dados, BI, Analytic
 
 ## 4. Endereços oficiais
 
-- Portfólio principal: `https://eduarda-reis-data-ai.eduardareis1616.chatgpt.site/`
+- Portfólio principal: `https://dudsstar16.github.io/data-ai-portfolio/`
 - GitHub: `https://github.com/dudsstar16`
 - LinkedIn: `https://www.linkedin.com/in/eduarda-reis-95b95624a/`
 - Vitrine de dashboards Power BI: `https://sites.google.com/view/portflioeduardareis/início`

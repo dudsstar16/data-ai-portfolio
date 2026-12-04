@@ -644,7 +644,7 @@
         "Agentes de IA"
       ],
       "url": "https://github.com/Lucas-AV/SyntonIA",
-      "summary": "Análise exploratória de faixas, gêneros e atributos de áudio do Spotify para fundamentar um agente conversacional de recomendação musical na Residência em IA (UnB).",
+      "summary": "Análise exploratória de faixas, gêneros e atributos de áudio do Spotify para fundamentar um agente conversacional de recomendação musical.",
       "linkLabel": "Ver repositório",
       "image": null,
       "imageAlt": null,
@@ -687,7 +687,7 @@
         "LLMs"
       ],
       "url": "https://github.com/aleesousa/BsBora",
-      "summary": "Sistema web da Residência em IA (UnB) que recomenda roteiros no DF conforme perfil, agenda e orçamento, integrando catálogo Supabase, busca vetorial, FastAPI e multiagentes com LLM.",
+      "summary": "Sistema web que recomenda roteiros no DF conforme perfil, agenda e orçamento, integrando catálogo Supabase, busca vetorial, FastAPI e multiagentes com LLM.",
       "linkLabel": "Ver repositório",
       "image": null,
       "imageAlt": null,

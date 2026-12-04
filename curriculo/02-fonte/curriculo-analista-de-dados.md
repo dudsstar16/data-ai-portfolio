@@ -1,20 +1,20 @@
 # Eduarda Reis
 
-Brasília, DF · +55 (61) 99319-4102 · eduardareisworkspace@gmail.com · [LinkedIn](https://www.linkedin.com/in/eduarda-reis-95b95624a/) · [GitHub](https://github.com/dudsstar16) · [Portfólio profissional](https://eduarda-reis-data-ai.eduardareis1616.chatgpt.site/) · [Dashboards](https://sites.google.com/view/portflioeduardareis/in%C3%ADcio)
+Brasília, DF · +55 (61) 99319-4102 · eduardareisworkspace@gmail.com · [LinkedIn](https://www.linkedin.com/in/eduarda-reis-95b95624a/) · [GitHub](https://github.com/dudsstar16) · [Portfólio profissional](https://dudsstar16.github.io/data-ai-portfolio/) · [Dashboards](https://sites.google.com/view/portflioeduardareis/in%C3%ADcio)
 
-## Analista de Dados | Power BI, SQL e Python | Automação e Agentes de IA
+## Analista de Dados I | Business Intelligence, SQL e Python | Automação e IA aplicada
 
-Analista de Dados com experiência prática em Business Intelligence, preparação de dados e automação em contextos de atendimento e operações. Trabalho com Power BI, DAX, Power Query, SQL e Python para transformar bases em indicadores, dashboards e processos ETL confiáveis. Também conduzo soluções de IA aplicada desde o levantamento de dores e definição do Job to Be Done até desenho, construção, testes e validação de agentes conversacionais e de desenvolvimento, conectando qualidade de dados, eficiência operacional e comunicação de insights.
+Analista de Dados I com experiência em Business Intelligence, qualidade de dados e automação para operações e relacionamento com clientes. Desenvolvi e mantive 12 dashboards em Power BI e automatizei mais de 10 relatórios em Python, reduzindo rotinas de 1–2 horas para menos de 5 minutos. Atuo com SQL, Power Query e DAX para transformar dados em indicadores confiáveis; também desenvolvo agentes de IA com testes, validação e revisão humana.
 
 ## Competências técnicas
 
-**Dados e BI:** Power BI, DAX, Power Query, SQL, modelagem de dados, ETL, análise exploratória, validação e qualidade de dados.
+**Dados e BI:** Power BI, DAX, Power Query, SQL, modelagem, ETL e qualidade de dados.
 
-**Python e automação:** Python, Power Automate, Pandas, OpenPyXL, PyAutoGUI, Git e GitHub.
+**Python e automação:** Python, Pandas, Power Automate e Git.
 
-**IA aplicada e agentes:** LLMs, engenharia de prompts, agentes conversacionais e de desenvolvimento, Microsoft Copilot Studio, guardrails, saídas estruturadas, fallback, revisão humana, testes automatizados e troubleshooting.
+**IA aplicada:** LLMs, Microsoft Copilot Studio, agentes conversacionais, saídas estruturadas, testes e revisão humana.
 
-**Negócios e CX:** NPS, CES, CSAT, CX/UX, indicadores de atendimento e comunicação de insights.
+**Negócios e CX:** NPS, CES, indicadores de atendimento e comunicação de insights.
 
 ## Experiência profissional
 
@@ -58,12 +58,6 @@ Analista de Dados com experiência prática em Business Intelligence, preparaç�
 
 ## Projetos selecionados
 
-### Sintonia Musical AI — Projeto acadêmico em andamento, UnB
-**TypeScript, Next.js, OpenAI API, Spotify API, D1, testes automatizados**
-
-- Desenvolvo um agente conversacional de recomendação musical com interpretação híbrida: regras determinísticas para casos simples e IA opcional, mediante consentimento, para mensagens ambíguas.
-- Implementei engenharia de prompts com saída JSON estruturada, guardrail de confiança mínima de 90%, fallback local, fila de revisão humana e tratamento de falhas para aumentar a confiabilidade e preservar a experiência do usuário.
-
 ### Relatórios de Faturamento com Python
 **Python, Pandas, OpenPyXL, PyAutoGUI** · [Código](https://github.com/dudsstar16/automacao-relatorios-faturamento-python)
 
@@ -79,9 +73,14 @@ Analista de Dados com experiência prática em Business Intelligence, preparaç�
 
 - Documentei e validei 4 regras de qualidade sobre mais de 300 registros, gerando uma base limpa e confiável para dashboard e análises reprodutíveis.
 
+### SyntonIA — Agente de recomendação musical
+**TypeScript, Next.js, OpenAI API, Spotify API, D1, testes automatizados** · [Código](https://github.com/Lucas-AV/SyntonIA)
+
+- Desenvolvo um agente conversacional de recomendação musical com interpretação híbrida: regras determinísticas para casos simples e IA opcional, mediante consentimento, para mensagens ambíguas.
+- Implementei saída JSON estruturada, fallback local, fila de revisão humana e tratamento de falhas para preservar a confiabilidade da recomendação.
+
 ## Formação
 
-- **Residência em Inteligência Artificial** — Universidade de Brasília (UnB), Campus Gama | 17/08/2026 - atual
 - **Formação Back-End em Python** — Bolsa Futuro Digital, Instituto Federal de Brasília | 13/05/2026 - 06/2027
 - **Análise e Desenvolvimento de Sistemas** — Universidade Católica de Brasília | 08/2022 - 12/2024
 
