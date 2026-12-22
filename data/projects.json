@@ -205,10 +205,19 @@
       "category": "review",
       "categoryLabel": "Revisar",
       "technologies": [
-        "HTML"
+        "JavaScript",
+        "business-intelligence",
+        "data-analyst",
+        "data-analytics",
+        "github-pages",
+        "javascript",
+        "portfolio",
+        "power-bi",
+        "python",
+        "sql"
       ],
       "url": "https://github.com/dudsstar16/data-ai-portfolio",
-      "summary": "Descrição de apresentação pendente de revisão.",
+      "summary": "Portfólio de Eduarda Reis, Analista de Dados I: experiências, projetos e certificados em Dados, BI, Automação e IA aplicada.",
       "linkLabel": "Ver repositório",
       "image": null,
       "imageAlt": null,
@@ -218,14 +227,14 @@
         "repositoryId": 1348431961,
         "defaultBranch": "master",
         "createdAt": "2026-08-27T11:54:20Z",
-        "updatedAt": "2026-11-22T14:25:21Z",
+        "updatedAt": "2026-12-22T01:33:38Z",
         "readmeEvidence": {
           "complete": false,
           "signals": [
             "data"
           ]
         },
-        "pushedAt": "2026-12-20T17:29:22Z",
+        "pushedAt": "2026-12-22T01:42:18Z",
         "readmeVersion": 2
       },
       "curation": {
@@ -233,11 +242,10 @@
         "confidence": "medium",
         "reasons": [
           "README precisa demonstrar problema, dados, método, validação, resultado e execução",
-          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão",
-          "aderência insuficiente às competências do portfólio"
+          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-12-04T22:10:18.946Z"
+        "reviewedAt": "2026-12-22T19:37:11.874Z"
       }
     },
     {
@@ -246,10 +254,14 @@
       "category": "review",
       "categoryLabel": "Revisar",
       "technologies": [
-        "Python"
+        "Python",
+        "backend",
+        "django",
+        "python",
+        "study-notes"
       ],
       "url": "https://github.com/dudsstar16/IFB-Estudos",
-      "summary": "aula curso python back-end",
+      "summary": "Aulas e exercícios da Formação Back-End em Python (IFB / Bolsa Futuro Digital).",
       "linkLabel": "Ver repositório",
       "image": null,
       "imageAlt": null,
@@ -285,10 +297,14 @@
       "category": "review",
       "categoryLabel": "Revisar",
       "technologies": [
-        "Python"
+        "Python",
+        "exercises",
+        "programming-fundamentals",
+        "python",
+        "study-notes"
       ],
       "url": "https://github.com/dudsstar16/Estudos-de-Python",
-      "summary": "Descrição de apresentação pendente de revisão.",
+      "summary": "Estudos de fundamentos de Python: condicionais, laços, manipulação de textos, formatação e bibliotecas.",
       "linkLabel": "Ver repositório",
       "image": null,
       "imageAlt": null,
@@ -323,9 +339,16 @@
       "title": "dio-customer-feedback-insights",
       "category": "review",
       "categoryLabel": "Revisar",
-      "technologies": [],
+      "technologies": [
+        "customer-experience",
+        "customer-feedback",
+        "dio",
+        "generative-ai",
+        "llm",
+        "prompt-engineering"
+      ],
       "url": "https://github.com/dudsstar16/dio-customer-feedback-insights",
-      "summary": "Descrição de apresentação pendente de revisão.",
+      "summary": "Desafio DIO de engenharia de prompts para gerar insights a partir de feedback de clientes.",
       "linkLabel": "Ver repositório",
       "image": null,
       "imageAlt": null,
@@ -348,11 +371,10 @@
         "confidence": "medium",
         "reasons": [
           "README precisa demonstrar problema, dados, método, validação, resultado e execução",
-          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão",
-          "aderência insuficiente às competências do portfólio"
+          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-12-04T22:10:18.947Z"
+        "reviewedAt": "2026-12-22T19:37:11.875Z"
       }
     },
     {
@@ -360,7 +382,14 @@
       "title": "miniguia-python-notebooklm",
       "category": "review",
       "categoryLabel": "Revisar",
-      "technologies": [],
+      "technologies": [
+        "dio",
+        "generative-ai",
+        "knowledge-base",
+        "notebooklm",
+        "python",
+        "study-guide"
+      ],
       "url": "https://github.com/dudsstar16/miniguia-python-notebooklm",
       "summary": "Projeto desenvolvido durante o desafio da DIO com o objetivo de construir uma base de conhecimento utilizando o Google NotebookLM para apoiar os estudos de Python voltados para Análise de Dados, Automação de Processos e Ciência de Dados.",
       "linkLabel": "Ver repositório",
@@ -398,7 +427,12 @@
       "category": "review",
       "categoryLabel": "Revisar",
       "technologies": [
-        "Jupyter Notebook"
+        "Jupyter Notebook",
+        "data-science",
+        "google-colab",
+        "jupyter-notebook",
+        "python",
+        "study-notes"
       ],
       "url": "https://github.com/dudsstar16/ciencia-de-dados-iesb",
       "summary": "Repositório destinado aos estudos e projetos da disciplina de Ciência de Dados e IA",
@@ -427,11 +461,10 @@
         "confidence": "medium",
         "reasons": [
           "README precisa demonstrar problema, dados, método, validação, resultado e execução",
-          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão",
-          "aderência insuficiente às competências do portfólio"
+          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-12-04T22:10:18.947Z"
+        "reviewedAt": "2026-12-22T19:37:11.875Z"
       }
     },
     {
@@ -440,10 +473,14 @@
       "category": "review",
       "categoryLabel": "Revisar",
       "technologies": [
-        "C"
+        "C",
+        "algorithms",
+        "c",
+        "programming-fundamentals",
+        "study-notes"
       ],
       "url": "https://github.com/dudsstar16/programacao-em-c-fundamentos",
-      "summary": "Descrição de apresentação pendente de revisão.",
+      "summary": "Exercícios e anotações de fundamentos da linguagem C feitos na graduação.",
       "linkLabel": "Ver repositório",
       "image": null,
       "imageAlt": null,
@@ -479,10 +516,17 @@
       "category": "review",
       "categoryLabel": "Revisar",
       "technologies": [
-        "TypeScript"
+        "TypeScript",
+        "dashboard",
+        "data-cleaning",
+        "data-quality",
+        "data-validation",
+        "excel",
+        "python",
+        "sales-analytics"
       ],
       "url": "https://github.com/dudsstar16/porsche-hygiene-pipeline",
-      "summary": "Pipeline de higiene e dashboard executivo de vendas Porsche.",
+      "summary": "Validação e higienização de dados de vendas (amostra Porsche) em Python, com registros inválidos auditáveis e dashboard executivo.",
       "linkLabel": "Ver repositório",
       "image": null,
       "imageAlt": null,
@@ -511,11 +555,10 @@
         "confidence": "medium",
         "reasons": [
           "README precisa demonstrar problema, dados, método, validação, resultado e execução",
-          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão",
-          "aderência insuficiente às competências do portfólio"
+          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-12-04T22:10:18.947Z"
+        "reviewedAt": "2026-12-22T19:37:11.875Z"
       }
     },
     {
@@ -523,9 +566,18 @@
       "title": "dudsstar16",
       "category": "review",
       "categoryLabel": "Revisar",
-      "technologies": [],
+      "technologies": [
+        "business-intelligence",
+        "data-analyst",
+        "microsoft-fabric",
+        "power-automate",
+        "power-bi",
+        "profile-readme",
+        "python",
+        "sql"
+      ],
       "url": "https://github.com/dudsstar16/dudsstar16",
-      "summary": "Professional GitHub profile for Eduarda Reis, Data Analyst.",
+      "summary": "Perfil profissional de Eduarda Reis, Analista de Dados I | Professional profile of Eduarda Reis, Data Analyst I.",
       "linkLabel": "Ver repositório",
       "image": null,
       "imageAlt": null,
@@ -535,14 +587,15 @@
         "repositoryId": 1366495610,
         "defaultBranch": "main",
         "createdAt": "2026-09-11T17:26:01Z",
-        "updatedAt": "2026-09-11T17:39:59Z",
+        "updatedAt": "2026-12-22T01:33:17Z",
         "readmeEvidence": {
           "complete": false,
           "signals": [
-            "data"
+            "data",
+            "result"
           ]
         },
-        "pushedAt": "2026-11-22T15:38:20Z",
+        "pushedAt": "2026-12-22T01:26:46Z",
         "readmeVersion": 2
       },
       "automation": {
@@ -554,11 +607,10 @@
         "confidence": "medium",
         "reasons": [
           "README precisa demonstrar problema, dados, método, validação, resultado e execução",
-          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão",
-          "aderência insuficiente às competências do portfólio"
+          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-12-04T22:10:18.947Z"
+        "reviewedAt": "2026-12-22T19:37:11.875Z"
       }
     },
     {
@@ -723,10 +775,16 @@
       "category": "review",
       "categoryLabel": "Revisar",
       "technologies": [
-        "Python"
+        "Python",
+        "cli",
+        "crud",
+        "mvc",
+        "postgresql",
+        "python",
+        "sql"
       ],
       "url": "https://github.com/dudsstar16/sistema_de_biblioteca_universitaria",
-      "summary": "Descrição de apresentação pendente de revisão.",
+      "summary": "Sistema de biblioteca em Python e PostgreSQL, com arquitetura MVC e CRUD de autores e livros pela linha de comando.",
       "linkLabel": "Ver repositório",
       "image": null,
       "imageAlt": null,
@@ -756,11 +814,10 @@
         "confidence": "medium",
         "reasons": [
           "README precisa demonstrar problema, dados, método, validação, resultado e execução",
-          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão",
-          "aderência insuficiente às competências do portfólio"
+          "o README precisa de resumos de problema, abordagem e entrega prontos para revisão"
         ],
         "reviewer": "rules-v1",
-        "reviewedAt": "2026-12-04T22:10:18.947Z"
+        "reviewedAt": "2026-12-22T19:37:11.876Z"
       }
     }
   ]

@@ -51,12 +51,12 @@ Leia este arquivo primeiro. Ele resume o estado atual do projeto em frases curta
 
 ## 5. Repositórios do GitHub na Fila de Revisão (Mais Aderentes a IA & Dados)
 
-- `porsche-hygiene-pipeline` (score 9, README ok: não): porsche-hygiene-pipeline
-- `miniguia-python-notebooklm` (score 7, README ok: não): miniguia-python-notebooklm
-- `dio-customer-feedback-insights` (score 6, README ok: não): dio-customer-feedback-insights
-- `ciencia-de-dados-iesb` (score 5, README ok: não): ciencia-de-dados-iesb
-- `estudos-de-python` (score 4, README ok: não): Estudos-de-Python
-- `ifb-estudos` (score 4, README ok: não): IFB-Estudos
+- `data-ai-portfolio` (score 19, README ok: não): data-ai-portfolio
+- `dudsstar16` (score 18, README ok: não): dudsstar16
+- `porsche-hygiene-pipeline` (score 16, README ok: não): porsche-hygiene-pipeline
+- `ciencia-de-dados-iesb` (score 9, README ok: não): ciencia-de-dados-iesb
+- `sistema-de-biblioteca-universitaria` (score 9, README ok: não): sistema_de_biblioteca_universitaria
+- `dio-customer-feedback-insights` (score 8, README ok: não): dio-customer-feedback-insights
 
 ## 6. Certificados Visíveis no Site (12/12)
 

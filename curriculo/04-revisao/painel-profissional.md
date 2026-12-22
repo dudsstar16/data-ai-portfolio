@@ -52,15 +52,15 @@ Pontuação é uma heurística transparente de aderência aos pilares; não repr
 | `desafio-primora` | published | 8 | ETL e qualidade de dados, Python e automação | manter em destaque |
 | `pokemon-tcg-data-modeling` | published | 5 | SQL e modelagem de dados | reavaliar espaço |
 | `report-automation` | published | 4 | Python e automação | manter em destaque |
-| `porsche-hygiene-pipeline` | review | 9 | Power BI e visualização, ETL e qualidade de dados | candidato forte após revisão editorial |
+| `data-ai-portfolio` | review | 19 | Power BI e visualização, SQL e modelagem de dados, Python e automação, Análise e estatística, IA aplicada e agentes | candidato forte após revisão editorial |
+| `dudsstar16` | review | 18 | Power BI e visualização, SQL e modelagem de dados, ETL e qualidade de dados, Python e automação | candidato forte após revisão editorial |
+| `porsche-hygiene-pipeline` | review | 16 | Power BI e visualização, ETL e qualidade de dados, Python e automação, Análise e estatística | candidato forte após revisão editorial |
+| `ciencia-de-dados-iesb` | review | 9 | Python e automação, Análise e estatística, IA aplicada e agentes | candidato forte após revisão editorial |
+| `sistema-de-biblioteca-universitaria` | review | 9 | SQL e modelagem de dados, Python e automação | candidato forte após revisão editorial |
+| `dio-customer-feedback-insights` | review | 8 | Análise e estatística, Negócio e comunicação, IA aplicada e agentes | candidato forte após revisão editorial |
 | `miniguia-python-notebooklm` | review | 7 | Python e automação, Análise e estatística | desenvolver evidência antes de publicar |
-| `dio-customer-feedback-insights` | review | 6 | Análise e estatística, Negócio e comunicação | desenvolver evidência antes de publicar |
-| `ciencia-de-dados-iesb` | review | 5 | Análise e estatística, IA aplicada e agentes | desenvolver evidência antes de publicar |
 | `estudos-de-python` | review | 4 | Python e automação | manter fora do portfólio principal |
 | `ifb-estudos` | review | 4 | Python e automação | manter fora do portfólio principal |
-| `sistema-de-biblioteca-universitaria` | review | 4 | Python e automação | manter fora do portfólio principal |
-| `data-ai-portfolio` | review | 0 | Sem aderência identificada pelo catálogo | manter fora do portfólio principal |
-| `dudsstar16` | review | 0 | Sem aderência identificada pelo catálogo | manter fora do portfólio principal |
 | `programacao-em-c-fundamentos` | review | 0 | Sem aderência identificada pelo catálogo | manter fora do portfólio principal |
 
 ## Certificados
