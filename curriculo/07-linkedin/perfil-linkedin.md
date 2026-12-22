@@ -4,11 +4,11 @@ Fonte editorial para manter o perfil coerente com o currículo e o portfólio. A
 
 ## Título recomendado
 
-**Analista de Dados | Power BI, SQL e Python | Automação e Agentes de IA**
+**Analista de Dados | Power BI, SQL e Python | Microsoft Fabric, Automação e Agentes de IA**
 
 ## Sobre
 
-Sou Analista de Dados com experiência prática em Business Intelligence, automação e análise de dados em contextos de atendimento e operações. Transformo bases em informações confiáveis para apoiar decisões, atuando na preparação e validação de dados, construção de indicadores e dashboards no Power BI e automação de rotinas com Python.
+Sou Analista de Dados com experiência prática em Business Intelligence, engenharia e qualidade de dados e automação em contextos de atendimento e operações. Transformo bases em informações confiáveis para apoiar decisões: estruturo pipelines no Microsoft Fabric, automatizo a ingestão de relatórios com Power Automate e SharePoint, monitoro a qualidade das bases e construo indicadores e dashboards no Power BI.
 
 Também desenvolvo soluções de IA aplicada desde o levantamento de dores e definição do Job to Be Done até o desenho, construção, testes e validação de agentes conversacionais e de desenvolvimento, incluindo agentes especialistas por assunto e chatbots no Microsoft Copilot Studio integrados a fluxos do Power Automate que buscam dados. Trabalho com prompts estruturados, LLMs, APIs, guardrails, saídas estruturadas, fallback e revisão humana, conectando qualidade de dados, visão de negócio e comunicação clara para públicos técnicos e não técnicos.
 
@@ -20,11 +20,13 @@ Também desenvolvo soluções de IA aplicada desde o levantamento de dores e def
 
 Atuo como Analista de Dados I pela Insi, alocada na área de Dados e Relacionamento com o Cliente da CNP Seguros Holding, dando continuidade ao trabalho iniciado no estágio e ampliando o escopo para automação e IA aplicada.
 
-- Mantenho e evoluo dashboards, indicadores e rotinas de dados relacionados à experiência do cliente.
-- Estruturo soluções a partir do levantamento de dores, da definição do Job to Be Done e do desenho de fluxos para automação e IA aplicada.
-- Desenvolvo agentes especialistas por assunto e chatbots conversacionais no Microsoft Copilot Studio, integrados a fluxos do Power Automate que buscam dados.
-- Desenvolvo, testo e valido agentes conversacionais e de desenvolvimento com Python, LLMs e APIs, usando guardrails, saídas estruturadas e revisão humana quando necessária.
-- Consolido, trato e valido dados para monitoramentos e apresentações gerenciais e analiso NPS, CES e indicadores de atendimento.
+- Mantenho e evoluo 5 dashboards em Power BI de atendimento, eficiência operacional, retenção e voz do cliente, com análises de NPS e CES.
+- Estruturei, com a equipe, uma arquitetura em camadas no Microsoft Fabric (Dataflows Gen2, Lakehouse e Warehouse), com pipeline agendado.
+- Automatizei a ingestão de 2 fluxos de dados: mais de 19 relatórios diários (D-1) recebidos por e-mail e salvos no SharePoint por gatilhos do Power Automate, e 3 relatórios de transcrições de atendimento.
+- Criei o monitoramento de qualidade das bases: chegada do arquivo, arquivo vazio, formato (CSV/XLSX), padrão de colunas e cabeçalhos e consistência dos dados.
+- Desenvolvi automações no Microsoft Teams que enviam aos gestores indicadores resumidos de monitoramento, com storytelling com dados.
+- Conduzo o discovery e o SIPOC de uma auditoria de vendas e construo a base de conhecimento de um agente de auditoria no Copilot Studio.
+- Testo e valido agentes com LLMs, guardrails e saídas estruturadas, incluindo a homologação (UAT) de um agente de consulta a dados, conferida com SQL.
 
 ### Estagiária de Análise de Dados — CNP Seguros Holding
 
@@ -119,7 +121,7 @@ Ao editar a experiência, mantenha **Notificar a rede** desativado. O anúncio d
 
 ## Competências prioritárias
 
-Power BI · SQL · Python · DAX · Power Query · ETL · Qualidade de Dados · Análise Exploratória · Visualização de Dados · Automação · Power Automate · Copilot Studio · Agentes de IA · LLMs · Engenharia de Prompts · Comunicação de Insights
+Power BI · SQL · Python · DAX · Power Query · Microsoft Fabric · Lakehouse · Data Warehouse · ETL · Qualidade de Dados · Análise Exploratória · Visualização de Dados · Automação · Power Automate · Copilot Studio · Agentes de IA · LLMs · Engenharia de Prompts · Comunicação de Insights
 
 Para o cargo atual, associe somente: **Microsoft Power BI · Python · SQL · Microsoft Power Automate · Inteligência Artificial**.
 

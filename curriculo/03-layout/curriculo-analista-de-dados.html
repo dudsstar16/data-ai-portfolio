@@ -156,6 +156,27 @@
       font-size: 7.5pt;
       line-height: 1.45;
     }
+    .result-list { display: grid; gap: 2.2mm; }
+    .result {
+      display: grid;
+      gap: .6mm;
+      padding: 1.9mm 2.2mm;
+      border-left: 2px solid var(--accent);
+      border-radius: 0 5px 5px 0;
+      background: var(--accent-soft);
+    }
+    .result strong {
+      color: var(--accent-ink);
+      font-size: 12pt;
+      font-weight: 820;
+      line-height: 1.05;
+      letter-spacing: -.04em;
+    }
+    .result span {
+      color: var(--muted);
+      font-size: 7.15pt;
+      line-height: 1.35;
+    }
     .experience + .experience { margin-top: 6mm; }
     .entry-head {
       display: grid;
@@ -343,8 +364,8 @@
         <p class="folio">01 / 02</p>
       </div>
       <h1>Eduarda Reis</h1>
-      <p class="role">Analista de Dados I | Business Intelligence, SQL e Python | Automação e IA aplicada</p>
-      <p class="summary">Analista de Dados I com experiência em Business Intelligence, qualidade de dados e automação. Desenvolvi e mantive 12 dashboards em Power BI e automatizei mais de 10 relatórios em Python, reduzindo rotinas de 1–2 horas para menos de 5 minutos. Atuo com SQL, Power Query e DAX para produzir indicadores confiáveis e desenvolvo agentes de IA com testes e revisão humana.</p>
+      <p class="role">Analista de Dados I | Power BI, SQL e Python | Microsoft Fabric, Automação e IA aplicada</p>
+      <p class="summary">Analista de Dados I com experiência em Business Intelligence, engenharia e qualidade de dados e automação. Mantenho 5 dashboards em Power BI, estruturei pipelines no Microsoft Fabric que automatizam a ingestão de mais de 20 relatórios e automatizei mais de 10 relatórios em Python, reduzindo rotinas de 1–2 horas para menos de 5 minutos. Desenvolvo agentes de IA no Copilot Studio com testes e revisão humana.</p>
       <nav class="contact" aria-label="Contatos profissionais">
         <span>Brasília, DF</span>
         <a href="tel:+5561993194102">+55 (61) 99319-4102</a>
@@ -358,27 +379,32 @@
     <div class="content-grid">
       <aside class="sidebar" aria-label="Perfil e competências">
         <section class="section">
-          <h2 class="section-title">Perfil</h2>
-          <p class="sidebar-copy">Transformo dados de operação e atendimento em indicadores, dashboards e rotinas confiáveis para apoiar decisões.</p>
+          <h2 class="section-title">Resultados</h2>
+          <div class="result-list">
+            <p class="result"><strong>20+</strong><span>relatórios com ingestão automatizada no Fabric e SharePoint</span></p>
+            <p class="result"><strong>&lt;5 min</strong><span>em rotinas que levavam 1–2 h, com automação em Python</span></p>
+            <p class="result"><strong>27M+</strong><span>linhas tratadas e analisadas em 10+ bases operacionais</span></p>
+            <p class="result"><strong>5</strong><span>dashboards Power BI mantidos para relacionamento com o cliente</span></p>
+          </div>
         </section>
 
         <section class="section">
           <h2 class="section-title">Competências técnicas</h2>
           <div class="skill-block">
             <span class="skill-label">Dados &amp; BI</span>
-            <p class="skill-copy">Power BI, DAX, Power Query, SQL, modelagem, ETL e qualidade de dados.</p>
+            <p class="skill-copy">Power BI, DAX, Power Query, SQL, Microsoft Fabric (Dataflows Gen2, Lakehouse, Warehouse e pipelines), modelagem, ETL e qualidade de dados.</p>
           </div>
           <div class="skill-block">
             <span class="skill-label">Python &amp; Automação</span>
-            <p class="skill-copy">Python, Pandas, Power Automate e Git.</p>
+            <p class="skill-copy">Python, Pandas, Power Automate, SharePoint, Microsoft Teams e Git.</p>
           </div>
           <div class="skill-block">
             <span class="skill-label">IA aplicada</span>
-            <p class="skill-copy">LLMs, Copilot Studio, agentes conversacionais, saídas estruturadas, testes e revisão humana.</p>
+            <p class="skill-copy">LLMs, Copilot Studio, agentes conversacionais, bases de conhecimento, saídas estruturadas, testes de aceitação (UAT) e revisão humana.</p>
           </div>
           <div class="skill-block">
             <span class="skill-label">Negócios &amp; CX</span>
-            <p class="skill-copy">NPS, CES, indicadores de atendimento e comunicação de insights.</p>
+            <p class="skill-copy">NPS, CES, indicadores de atendimento, discovery, SIPOC e storytelling com dados.</p>
           </div>
         </section>
       </aside>
@@ -394,10 +420,13 @@
             </div>
             <p class="meta">Insi · Atuação terceirizada na CNP Seguros Holding · Dados e Relacionamento com o Cliente</p>
             <ul>
-              <li>Atuo na mesma equipe da CNP Seguros Holding, mantendo dashboards, bases e análises de NPS e CES que apoiam monitoramentos e decisões na área de relacionamento com o cliente.</li>
-              <li>Estruturo soluções a partir do levantamento de dores, definição do Job to Be Done e desenho de fluxos para automação e IA aplicada.</li>
-              <li>Desenvolvo agentes especialistas por assunto e chatbots conversacionais no Copilot Studio, integrados a fluxos do Power Automate que buscam dados.</li>
-              <li>Desenvolvo, testo e valido agentes conversacionais e de desenvolvimento com Python, LLMs e APIs, usando guardrails, saídas estruturadas e revisão humana quando necessária.</li>
+              <li>Mantenho e evoluo <strong class="metric">5 dashboards</strong> em Power BI de atendimento, eficiência operacional, retenção e voz do cliente, com análises de NPS e CES.</li>
+              <li>Estruturei, com a equipe, uma arquitetura em camadas no <strong class="metric">Microsoft Fabric</strong> (Dataflows Gen2, Lakehouse e Warehouse), com pipeline agendado.</li>
+              <li>Automatizei a ingestão de <strong class="metric">2 fluxos de dados</strong>: <strong class="metric">19+ relatórios diários</strong> (D-1) recebidos por e-mail e salvos no SharePoint por gatilhos do Power Automate, e <strong class="metric">3 relatórios</strong> de transcrições de atendimento.</li>
+              <li>Criei o monitoramento de qualidade das bases: chegada do arquivo, arquivo vazio, formato (CSV/XLSX), padrão de colunas e cabeçalhos e consistência dos dados.</li>
+              <li>Desenvolvi automações no Microsoft Teams que enviam aos gestores indicadores resumidos de monitoramento, com storytelling com dados.</li>
+              <li>Conduzo o discovery e o SIPOC de uma auditoria de vendas e construo a base de conhecimento de um agente de auditoria no Copilot Studio.</li>
+              <li>Testo e valido agentes com LLMs, guardrails e saídas estruturadas, incluindo a homologação (UAT) de um agente de consulta a dados, conferida com SQL.</li>
             </ul>
           </article>
 
@@ -408,8 +437,8 @@
             </div>
             <p class="meta">CNP Seguros Holding · Dados e Relacionamento com o Cliente</p>
             <ul>
-              <li>Desenvolvi e mantive <strong class="metric">12 dashboards</strong> em Power BI, consolidando <strong class="metric">2 fontes</strong> para acompanhar atendimento, NPS e CES.</li>
-              <li>Consolidei, tratei e validei <strong class="metric">3 bases</strong> e analisei diariamente NPS e CES para monitoramentos e apresentações gerenciais.</li>
+              <li>Desenvolvi e mantive <strong class="metric">12 dashboards</strong> em Power BI, com <strong class="metric">2 fontes</strong>, para atendimento, NPS e CES.</li>
+              <li>Tratei e validei <strong class="metric">3 bases</strong> e analisei NPS e CES diariamente para apresentações gerenciais.</li>
               <li>Automatizei <strong class="metric">10+ relatórios</strong> em Python e apoiei processos de ETL, reduzindo o processamento de <strong class="metric">1-2 horas para menos de 5 minutos</strong>.</li>
             </ul>
           </article>
@@ -421,8 +450,7 @@
             </div>
             <p class="meta">DatAí · Empresa Júnior de Dados · Voluntária</p>
             <ul>
-              <li>Coordenei pesquisa e desenvolvimento em <strong class="metric">3 projetos</strong>, organizando prioridades, requisitos e entregas com uma equipe de <strong class="metric">até 4 pessoas</strong>.</li>
-              <li>Pesquisei, prototipei e desenvolvi soluções orientadas a dados para <strong class="metric">6 desafios de negócio</strong> em 3 iniciativas multidisciplinares.</li>
+              <li>Coordenei pesquisa e desenvolvimento em <strong class="metric">3 projetos</strong>, com equipe de <strong class="metric">até 4 pessoas</strong>, prototipando soluções orientadas a dados para <strong class="metric">6 desafios de negócio</strong>.</li>
             </ul>
           </article>
 
@@ -434,8 +462,7 @@
             <p class="meta">BRB · Banco de Brasília</p>
             <ul>
               <li>Tratei, manipulei e analisei <strong class="metric">10+ bases</strong> operacionais, totalizando <strong class="metric">27+ milhões de linhas</strong>.</li>
-              <li>Integrei <strong class="metric">4 fontes</strong> em <strong class="metric">10+ análises exploratórias</strong>, com consultas SQL no banco Benner, e contribuí para a construção de <strong class="metric">3 indicadores</strong> e relatórios, com dashboards em Power BI.</li>
-              <li>Otimizei rotinas aplicáveis de preparação, reduzindo atividades que levavam horas para <strong class="metric">menos de 5 minutos</strong>.</li>
+              <li>Integrei <strong class="metric">4 fontes</strong> em <strong class="metric">10+ análises exploratórias</strong>, com consultas SQL no banco Benner, e contribuí para <strong class="metric">3 indicadores</strong> com dashboards em Power BI. Reduzi rotinas de preparação de horas para <strong class="metric">menos de 5 minutos</strong>.</li>
             </ul>
           </article>
         </section>
@@ -463,7 +490,9 @@
             <span class="tag">DAX</span>
             <span class="tag">Power Query</span>
             <span class="tag">Power Automate</span>
+            <span class="tag accent">Microsoft Fabric</span>
             <span class="tag">Copilot Studio</span>
+            <span class="tag">SharePoint</span>
             <span class="tag">Pandas</span>
             <span class="tag">Git</span>
           </div>
@@ -478,7 +507,7 @@
         <section class="section">
           <h2 class="section-title">Certificações</h2>
           <!-- certificates:start -->
-<ul class="certification-list"><li>Formação Power BI · Alura</li><li>Cálculos com DAX · Alura</li><li>ETL no Power Query · Alura</li><li>Administrando Banco de Dados · Fundação Bradesco</li></ul>
+<ul class="certification-list"><li>Formação Power BI · Alura</li><li>Cálculos com DAX · Alura</li><li>ETL no Power Query · Alura</li><li>Visualização e análise no Power BI · Alura</li><li>Fundamentos de Business Intelligence (BI) · DIO</li><li>Consultas SQL com Microsoft Copilot · DIO</li><li>Administrando Banco de Dados · Fundação Bradesco</li><li>Fundamentos de Modelos de Linguagem de Grande Escala · DIO</li><li>Criando Agentes de Tratamento de Dados · DIO</li><li>Aplicações Práticas de LLMs · DIO</li><li>Técnicas de Engenharia de Prompt · DIO</li><li>AI Reports com Excel, GPT Agents e Claude · DIO</li></ul>
 <!-- certificates:end -->
         </section>
       </aside>

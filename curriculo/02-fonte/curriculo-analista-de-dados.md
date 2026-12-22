@@ -2,29 +2,39 @@
 
 Brasília, DF · +55 (61) 99319-4102 · eduardareisworkspace@gmail.com · [LinkedIn](https://www.linkedin.com/in/eduarda-reis-95b95624a/) · [GitHub](https://github.com/dudsstar16) · [Portfólio profissional](https://dudsstar16.github.io/data-ai-portfolio/) · [Dashboards](https://sites.google.com/view/portflioeduardareis/in%C3%ADcio)
 
-## Analista de Dados I | Business Intelligence, SQL e Python | Automação e IA aplicada
+## Analista de Dados I | Power BI, SQL e Python | Microsoft Fabric, Automação e IA aplicada
 
-Analista de Dados I com experiência em Business Intelligence, qualidade de dados e automação para operações e relacionamento com clientes. Desenvolvi e mantive 12 dashboards em Power BI e automatizei mais de 10 relatórios em Python, reduzindo rotinas de 1–2 horas para menos de 5 minutos. Atuo com SQL, Power Query e DAX para transformar dados em indicadores confiáveis; também desenvolvo agentes de IA com testes, validação e revisão humana.
+Analista de Dados I com experiência em Business Intelligence, engenharia e qualidade de dados e automação para relacionamento com clientes. Mantenho 5 dashboards em Power BI, estruturei pipelines no Microsoft Fabric que automatizam a ingestão de mais de 20 relatórios e automatizei mais de 10 relatórios em Python, reduzindo rotinas de 1–2 horas para menos de 5 minutos. Desenvolvo agentes de IA no Copilot Studio com testes, validação e revisão humana.
+
+## Resultados em destaque
+
+- **20+ relatórios** com ingestão automatizada no Microsoft Fabric e no SharePoint.
+- **1–2 h → menos de 5 min** no processamento de relatórios automatizados em Python.
+- **27+ milhões de linhas** tratadas e analisadas em 10+ bases operacionais.
+- **5 dashboards** em Power BI mantidos para a área de relacionamento com o cliente.
 
 ## Competências técnicas
 
-**Dados e BI:** Power BI, DAX, Power Query, SQL, modelagem, ETL e qualidade de dados.
+**Dados e BI:** Power BI, DAX, Power Query, SQL, Microsoft Fabric (Dataflows Gen2, Lakehouse, Warehouse e pipelines), modelagem, ETL e qualidade de dados.
 
-**Python e automação:** Python, Pandas, Power Automate e Git.
+**Python e automação:** Python, Pandas, Power Automate, SharePoint, Microsoft Teams e Git.
 
-**IA aplicada:** LLMs, Microsoft Copilot Studio, agentes conversacionais, saídas estruturadas, testes e revisão humana.
+**IA aplicada:** LLMs, Microsoft Copilot Studio, agentes conversacionais, bases de conhecimento, saídas estruturadas, testes de aceitação (UAT) e revisão humana.
 
-**Negócios e CX:** NPS, CES, indicadores de atendimento e comunicação de insights.
+**Negócios e CX:** NPS, CES, indicadores de atendimento, discovery, SIPOC e storytelling com dados.
 
 ## Experiência profissional
 
 ### Analista de Dados I — Insi
 **09/2026 - atual | Atuação terceirizada na CNP Seguros Holding | Dados e Relacionamento com o Cliente**
 
-- Atuo na mesma equipe da CNP Seguros Holding, mantendo dashboards, bases e análises de NPS e CES que apoiam monitoramentos e decisões na área de relacionamento com o cliente.
-- Estruturo soluções a partir do levantamento de dores, da definição do Job to Be Done e do desenho de fluxos para automação e IA aplicada.
-- Desenvolvo agentes especialistas por assunto e chatbots conversacionais no Microsoft Copilot Studio, integrados a fluxos do Power Automate que buscam dados.
-- Desenvolvo, testo e valido agentes conversacionais e de desenvolvimento com Python, LLMs e APIs, usando guardrails, saídas estruturadas e revisão humana quando necessária.
+- Mantenho e evoluo 5 dashboards em Power BI de atendimento, eficiência operacional, retenção e voz do cliente, com análises de NPS e CES para a área de relacionamento com o cliente.
+- Estruturei, com a equipe, uma arquitetura em camadas no Microsoft Fabric (Dataflows Gen2, Lakehouse e Warehouse), com pipeline agendado.
+- Automatizei a ingestão de 2 fluxos de dados: mais de 19 relatórios diários (D-1) recebidos por e-mail e salvos no SharePoint por gatilhos do Power Automate, e 3 relatórios de transcrições de atendimento.
+- Criei o monitoramento de qualidade das bases, que verifica a chegada do arquivo, arquivo vazio, formato (CSV/XLSX), padrão de colunas e cabeçalhos e a consistência dos dados.
+- Desenvolvi automações no Microsoft Teams que enviam aos gestores indicadores resumidos de monitoramento, com storytelling com dados.
+- Conduzo o discovery e o SIPOC de uma auditoria de vendas e construo a base de conhecimento de um agente de auditoria no Copilot Studio.
+- Testo e valido agentes com LLMs, guardrails e saídas estruturadas, incluindo a homologação (UAT) de um agente de consulta a dados, conferida com SQL.
 
 ### Estagiária de Análise de Dados — CNP Seguros Holding
 **02/2026 - 08/2026 | Dados e Relacionamento com o Cliente**
@@ -36,15 +46,13 @@ Analista de Dados I com experiência em Business Intelligence, qualidade de dado
 ### Líder de Pesquisa e Desenvolvimento de Dados — DatAí
 **08/2025 - 08/2026 | Empresa Júnior de Dados | Voluntária**
 
-- Coordenei pesquisa e desenvolvimento em 3 projetos colaborativos, organizando prioridades, requisitos e entregas com uma equipe de até 4 pessoas.
-- Pesquisei, prototipei e desenvolvi soluções orientadas a dados para 6 desafios de negócio, acompanhando 3 iniciativas multidisciplinares.
+- Coordenei pesquisa e desenvolvimento em 3 projetos colaborativos, com equipe de até 4 pessoas, prototipando soluções orientadas a dados para 6 desafios de negócio.
 
 ### Estagiária de Análise de Dados — BRB, Banco de Brasília
 **07/2025 - 01/2026**
 
 - Tratei, manipulei e analisei mais de 10 bases operacionais, totalizando mais de 27 milhões de linhas para análises internas.
-- Integrei 4 fontes em mais de 10 análises exploratórias, com consultas SQL no banco de dados Benner, e contribuí para a construção de 3 indicadores e relatórios, com dashboards em Power BI, disponibilizados a áreas do banco.
-- Otimizei rotinas aplicáveis de preparação de dados, reduzindo atividades que levavam horas para menos de 5 minutos.
+- Integrei 4 fontes em mais de 10 análises exploratórias, com consultas SQL no banco de dados Benner, e contribuí para a construção de 3 indicadores e relatórios, com dashboards em Power BI. Otimizei rotinas de preparação de dados, reduzindo atividades que levavam horas para menos de 5 minutos.
 
 ### Experiência adicional em tecnologia
 
@@ -96,5 +104,13 @@ Contribuição em Ciência de Dados em um protótipo colaborativo que combina ca
 - Formação Power BI · Alura
 - Cálculos com DAX · Alura
 - ETL no Power Query · Alura
+- Visualização e análise no Power BI · Alura
+- Fundamentos de Business Intelligence (BI) · DIO
+- Consultas SQL com Microsoft Copilot · DIO
 - Administrando Banco de Dados · Fundação Bradesco
+- Fundamentos de Modelos de Linguagem de Grande Escala · DIO
+- Criando Agentes de Tratamento de Dados · DIO
+- Aplicações Práticas de LLMs · DIO
+- Técnicas de Engenharia de Prompt · DIO
+- AI Reports com Excel, GPT Agents e Claude · DIO
 <!-- certificates:end -->

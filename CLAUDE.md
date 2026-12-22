@@ -52,7 +52,13 @@ Eduarda transforma dores, bases e processos em decisões e soluções confiávei
 
 Estas informações aparecem no currículo e/ou portfólio atual. Não aumente, combine ou extrapole os números sem nova evidência:
 
-- 12 dashboards em Power BI desenvolvidos e mantidos no contexto da CNP Seguros Holding.
+- 12 dashboards em Power BI desenvolvidos e mantidos no estágio na CNP Seguros Holding (número histórico do estágio; conferir com Eduarda se ainda vale).
+- 5 dashboards em Power BI mantidos no cargo atual de Analista de Dados I (confirmado em 21/12/2026).
+- Arquitetura em camadas no Microsoft Fabric (Dataflows Gen2, Lakehouse e Warehouse) com pipeline agendado, estruturada com a equipe.
+- Ingestão automatizada de 2 fluxos: 19+ relatórios diários (D-1) do e-mail para o SharePoint via gatilho do Power Automate e 3 relatórios de transcrições (por isso "mais de 20 relatórios").
+- Monitoramento de qualidade das bases: chegada do arquivo, arquivo vazio, formato CSV/XLSX, padrão de colunas e cabeçalhos e consistência dos dados.
+- Automações no Microsoft Teams com indicadores resumidos para gestores.
+- Discovery, SIPOC e base de conhecimento de um agente de auditoria de vendas no Copilot Studio; tester na homologação (UAT) de um agente de consulta a dados, conferindo respostas com SQL. Nunca citar nomes internos dos agentes ou produtos.
 - Consolidação de dados de 2 fontes e validação de 3 bases das Centrais de Atendimento.
 - Análise diária de NPS e CES para monitoramentos e apresentações gerenciais.
 - Mais de 10 relatórios recorrentes automatizados em Python.
@@ -218,8 +224,8 @@ O catálogo pode conter muitos itens em revisão. Volume não é objetivo; relev
 
 Limites atuais:
 
-- até 8 certificados visíveis no site;
-- até 6 certificados selecionados no currículo;
+- até 12 certificados visíveis no site;
+- até 12 certificados selecionados no currículo (seleção humana de 21/12/2026, agrupada em BI, SQL e IA aplicada);
 - demais itens permanecem no catálogo como revisão ou histórico.
 
 Um certificado só deve ser publicado quando o PDF confirmar título, emissor e data e quando houver aderência suficiente ao posicionamento. Cursos introdutórios repetidos não devem ocupar espaço de evidências mais fortes.

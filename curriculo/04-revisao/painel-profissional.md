@@ -7,7 +7,7 @@ Relatório determinístico para apoiar decisões humanas. Ele usa somente os met
 | Campo | Valor |
 | --- | --- |
 | Cargo-alvo | Analista de Dados I |
-| Posicionamento | Analista de Dados I \| Business Intelligence, SQL e Python \| Automação e IA aplicada |
+| Posicionamento | Analista de Dados I \| Power BI, SQL e Python \| Microsoft Fabric, Automação e IA aplicada |
 | Transição | Analista de Dados I, efetiva desde 2026-09-10 |
 | Estado da transição | confirmed — confirmação registrada |
 
@@ -18,11 +18,11 @@ Relatório determinístico para apoiar decisões humanas. Ele usa somente os met
 | Conteúdo | Publicados | Em revisão | Limite recomendado |
 | --- | ---: | ---: | ---: |
 | Projetos | 9 | 10 | 9 no portfólio principal |
-| Certificados | 16 | 53 | 8 no site / 6 no currículo |
+| Certificados | 21 | 48 | 12 no site / 12 no currículo |
 
 Há **0 certificado(s)** sem instituição ou data confirmada. Eles não devem ser publicados até a conferência do PDF.
 
-Na fila de revisão, **3** têm alta aderência pelos metadados, **25** são contextuais e **25** são complementares ou ainda não têm sinal suficiente no título.
+Na fila de revisão, **1** têm alta aderência pelos metadados, **23** são contextuais e **24** são complementares ou ainda não têm sinal suficiente no título.
 
 ## Próximas credenciais
 
@@ -52,10 +52,10 @@ Pontuação é uma heurística transparente de aderência aos pilares; não repr
 | `desafio-primora` | published | 8 | ETL e qualidade de dados, Python e automação | manter em destaque |
 | `pokemon-tcg-data-modeling` | published | 5 | SQL e modelagem de dados | reavaliar espaço |
 | `report-automation` | published | 4 | Python e automação | manter em destaque |
+| `porsche-hygiene-pipeline` | review | 9 | Power BI e visualização, ETL e qualidade de dados | candidato forte após revisão editorial |
 | `miniguia-python-notebooklm` | review | 7 | Python e automação, Análise e estatística | desenvolver evidência antes de publicar |
 | `dio-customer-feedback-insights` | review | 6 | Análise e estatística, Negócio e comunicação | desenvolver evidência antes de publicar |
 | `ciencia-de-dados-iesb` | review | 5 | Análise e estatística, IA aplicada e agentes | desenvolver evidência antes de publicar |
-| `porsche-hygiene-pipeline` | review | 5 | Power BI e visualização | desenvolver evidência antes de publicar |
 | `estudos-de-python` | review | 4 | Python e automação | manter fora do portfólio principal |
 | `ifb-estudos` | review | 4 | Python e automação | manter fora do portfólio principal |
 | `sistema-de-biblioteca-universitaria` | review | 4 | Python e automação | manter fora do portfólio principal |
@@ -72,22 +72,25 @@ A tabela mostra a seleção sugerida, os publicados que perderam prioridade e os
 | `curso-iniciante-de-bi` | published | 5 | Power BI e visualização | selecionar |
 | `calculos-com-dax` | published | 5 | Power BI e visualização | selecionar |
 | `etl-no-power-query` | published | 4 | ETL e qualidade de dados | selecionar |
-| `administrando-banco-de-dados` | published | 5 | SQL e modelagem de dados | selecionar |
 | `visualizacao-e-analise-no-power-bi` | published | 5 | Power BI e visualização | selecionar |
+| `fundamentos-de-business-intelligence-bi` | published | 5 | Power BI e visualização | selecionar |
+| `consultas-sql-com-copilot` | published | 7 | SQL e modelagem de dados, IA aplicada e agentes | selecionar |
+| `administrando-banco-de-dados` | published | 5 | SQL e modelagem de dados | selecionar |
+| `fundamentos-de-llm` | published | 2 | IA aplicada e agentes | selecionar |
+| `criando-agentes-de-tratamento-de-dados` | published | 6 | ETL e qualidade de dados, IA aplicada e agentes | selecionar |
+| `aplicacoes-praticas-de-llms` | published | 0 | Sem aderência identificada pelo catálogo | selecionar |
+| `tecnicas-de-engenharia-de-prompt` | published | 2 | IA aplicada e agentes | selecionar |
+| `ai-reports-com-ecel-gpt-agents-e-claude` | published | 6 | ETL e qualidade de dados, IA aplicada e agentes | selecionar |
 | `introducao-a-analise-de-dados-power-bi` | published | 8 | Power BI e visualização, Análise e estatística | reduzir redundância no site |
-| `consultas-sql-com-copilot` | published | 7 | SQL e modelagem de dados, IA aplicada e agentes | reduzir redundância no site |
-| `ai-reports-com-ecel-gpt-agents-e-claude` | published | 6 | ETL e qualidade de dados, IA aplicada e agentes | reduzir redundância no site |
 | `insights-feedback-clientes-bancarios` | published | 6 | Análise e estatística, Negócio e comunicação | reduzir redundância no site |
 | `primeiro-dashboard-power-bi` | published | 5 | Power BI e visualização | reduzir redundância no site |
 | `banco-de-dados-relacionais` | published | 5 | SQL e modelagem de dados | reduzir redundância no site |
 | `arquivos-e-dados-externos-em-python` | published | 4 | Python e automação | reduzir redundância no site |
+| `fundamentos-teoricos-sobre-etl` | published | 4 | ETL e qualidade de dados | reduzir redundância no site |
 | `processo-de-etl-com-excel-e-power-query` | published | 4 | ETL e qualidade de dados | reduzir redundância no site |
 | `fundamentos-de-ia` | published | 2 | IA aplicada e agentes | reduzir redundância no site |
-| `fundamentos-de-llm` | published | 2 | IA aplicada e agentes | reduzir redundância no site |
 | `introducao-a-engenharia-de-prompts` | published | 2 | IA aplicada e agentes | reduzir redundância no site |
-| `criando-agentes-de-tratamento-de-dados` | review | 6 | ETL e qualidade de dados, IA aplicada e agentes | avaliar após confirmação editorial |
 | `imersao-em-inteligencia-artificial-e-edados-com-claude-code-e-excel` | review | 6 | ETL e qualidade de dados, IA aplicada e agentes | avaliar após confirmação editorial |
-| `fundamentos-de-business-intelligence-bi` | review | 5 | Power BI e visualização | avaliar após confirmação editorial |
 
 ## Como usar
 

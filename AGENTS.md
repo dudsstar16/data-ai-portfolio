@@ -40,7 +40,7 @@ Em cada objetivo novo, use a skill [controle-execucao-eficiente](.agents/skills/
 4. Falta de evidência, substituição ou promoção: manter em revisão e explicar a próxima ação.
 5. Antes de entregar: `npm run check` e `npm run build`.
 
-Limites atuais: 8 certificados visíveis no site, 6 no currículo e 9 projetos, dos quais 4 são cases principais. Nunca edite `dist/` diretamente.
+Limites atuais: 12 certificados visíveis no site, 12 no currículo e 9 projetos, dos quais 4 são cases principais. Nunca edite `dist/` diretamente.
 
 ## Project Structure & Module Organization
 

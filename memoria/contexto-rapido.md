@@ -11,7 +11,7 @@ Leia este arquivo primeiro. Ele resume o estado atual do projeto em frases curta
 ## 1. Identidade e Posicionamento
 
 - **Profissional:** Eduarda Reis — Analista de Dados I (Insi / atuação na CNP Seguros Holding, desde 2026-09-10).
-- **Alvo e foco:** Analista de Dados I | Analista de Dados I | Business Intelligence, SQL e Python | Automação e IA aplicada.
+- **Alvo e foco:** Analista de Dados I | Analista de Dados I | Power BI, SQL e Python | Microsoft Fabric, Automação e IA aplicada.
 - **Métricas-chave no site:** 27M+ linhas no BRB; 12 dashboards em Power BI; relatórios de 1–2h para <5min; 3 anos em Londres (inglês fluente).
 
 ## 2. Fluxo Geral de Comandos por Ação (Guia Rápido)
@@ -32,7 +32,7 @@ Leia este arquivo primeiro. Ele resume o estado atual do projeto em frases curta
 - `AGENTS.md`: repositório principal e skill de controle de execução. Pause antes de trocar modelo ou esforço.
 - `index.html`: estrutura do site; estilos e scripts editoriais ficam em `public/styles/` e `public/scripts/`.
 - `data/projects.json`: 9 publicados (limite: 9) e 10 em revisão.
-- `data/certificates.json`: 16 publicados (5 visíveis no site, limite: 8) e 53 em revisão.
+- `data/certificates.json`: 21 publicados (12 visíveis no site, limite: 12) e 48 em revisão.
 - `curriculo/02-fonte/curriculo-analista-de-dados.md`: Texto-fonte do currículo (sincronizado com layout HTML e PDF de 2 páginas).
 - `curriculo/04-revisao/painel-profissional.md`: Painel determinístico gerado por `npm run career:review`.
 - `dist/`: Saída gerada por `npm run build`. Nunca editar diretamente.
@@ -51,24 +51,31 @@ Leia este arquivo primeiro. Ele resume o estado atual do projeto em frases curta
 
 ## 5. Repositórios do GitHub na Fila de Revisão (Mais Aderentes a IA & Dados)
 
+- `porsche-hygiene-pipeline` (score 9, README ok: não): porsche-hygiene-pipeline
 - `miniguia-python-notebooklm` (score 7, README ok: não): miniguia-python-notebooklm
 - `dio-customer-feedback-insights` (score 6, README ok: não): dio-customer-feedback-insights
 - `ciencia-de-dados-iesb` (score 5, README ok: não): ciencia-de-dados-iesb
-- `porsche-hygiene-pipeline` (score 5, README ok: não): porsche-hygiene-pipeline
 - `estudos-de-python` (score 4, README ok: não): Estudos-de-Python
 - `ifb-estudos` (score 4, README ok: não): IFB-Estudos
 
-## 6. Certificados Visíveis no Site (5/8)
+## 6. Certificados Visíveis no Site (12/12)
 
 - `curso-iniciante-de-bi` (#1, score 5): Formação Power BI (Alura, 28/11/2025)
 - `calculos-com-dax` (#2, score 5): Cálculos com DAX (Alura, 14/09/2025)
 - `etl-no-power-query` (#3, score 4): ETL no Power Query (Alura, 13/09/2025)
-- `administrando-banco-de-dados` (#4, score 5): Administrando Banco de Dados (Fundação Bradesco, 08/01/2026)
-- `visualizacao-e-analise-no-power-bi` (#5, score 5): Visualização e análise no Power BI (Alura, 28/11/2025)
+- `visualizacao-e-analise-no-power-bi` (#4, score 5): Visualização e análise no Power BI (Alura, 28/11/2025)
+- `fundamentos-de-business-intelligence-bi` (#5, score 5): Fundamentos de Business Intelligence (BI) (DIO, 01/09/2026)
+- `consultas-sql-com-copilot` (#6, score 7): Consultas SQL com Microsoft Copilot (DIO, 31/07/2026)
+- `administrando-banco-de-dados` (#7, score 5): Administrando Banco de Dados (Fundação Bradesco, 08/01/2026)
+- `fundamentos-de-llm` (#8, score 2): Fundamentos de Modelos de Linguagem de Grande Escala (DIO, 09/07/2026)
+- `criando-agentes-de-tratamento-de-dados` (#9, score 6): Criando Agentes de Tratamento de Dados (DIO, 03/09/2026)
+- `aplicacoes-praticas-de-llms` (#10, score 0): Aplicações Práticas de LLMs (DIO, 21/11/2026)
+- `tecnicas-de-engenharia-de-prompt` (#11, score 2): Técnicas de Engenharia de Prompt (DIO, 14/07/2026)
+- `ai-reports-com-ecel-gpt-agents-e-claude` (#12, score 6): AI Reports com Excel, GPT Agents e Claude (DIO, 06/09/2026)
 
-## 7. Certificados no Currículo (4/6)
+## 7. Certificados no Currículo (12/12)
 
-- Formação Power BI · Cálculos com DAX · ETL no Power Query · Administrando Banco de Dados
+- Formação Power BI · Cálculos com DAX · ETL no Power Query · Visualização e análise no Power BI · Fundamentos de Business Intelligence (BI) · Consultas SQL com Microsoft Copilot · Administrando Banco de Dados · Fundamentos de Modelos de Linguagem de Grande Escala · Criando Agentes de Tratamento de Dados · Aplicações Práticas de LLMs · Técnicas de Engenharia de Prompt · AI Reports com Excel, GPT Agents e Claude
 
 ## 8. Como Manter Site e Currículo Sempre Atualizados Automaticamente
 

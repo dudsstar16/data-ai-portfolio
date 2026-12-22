@@ -3,7 +3,7 @@
   "target": {
     "role": "Analista de Dados",
     "level": "I",
-    "positioning": "Analista de Dados I | Business Intelligence, SQL e Python | Automação e IA aplicada"
+    "positioning": "Analista de Dados I | Power BI, SQL e Python | Microsoft Fabric, Automação e IA aplicada"
   },
   "links": {
     "primaryPortfolio": "https://dudsstar16.github.io/data-ai-portfolio/",
@@ -20,8 +20,8 @@
   },
   "selectionPolicy": {
     "portfolioProjectLimit": 9,
-    "siteCertificateLimit": 8,
-    "resumeCertificateLimit": 6
+    "siteCertificateLimit": 12,
+    "resumeCertificateLimit": 12
   },
   "competencyPillars": [
     {
@@ -40,13 +40,13 @@
       "id": "data-quality-etl",
       "label": "ETL e qualidade de dados",
       "weight": 4,
-      "keywords": ["etl", "power query", "excel", "qualidade", "quality", "limpeza", "tratamento", "validacao"]
+      "keywords": ["etl", "power query", "excel", "qualidade", "quality", "limpeza", "tratamento", "validacao", "fabric", "lakehouse", "warehouse", "pipeline", "dataflow"]
     },
     {
       "id": "python-automation",
       "label": "Python e automação",
       "weight": 4,
-      "keywords": ["python", "pandas", "openpyxl", "automacao", "pyautogui"]
+      "keywords": ["python", "pandas", "openpyxl", "automacao", "pyautogui", "power automate", "sharepoint", "teams"]
     },
     {
       "id": "analytics",
@@ -83,5 +83,5 @@
       "url": "https://grow.google/certificates/data-analytics/"
     }
   ],
-  "lastReviewed": "2026-12-04"
+  "lastReviewed": "2026-12-21"
 }

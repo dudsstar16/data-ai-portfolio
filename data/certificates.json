@@ -59,7 +59,7 @@
       "displayDate": "28/11/2025",
       "sourceFile": "Visualizando e Analisando os Dados - BI.pdf",
       "status": "published",
-      "displayOrder": 5,
+      "displayOrder": 4,
       "sha256": "a2acef3e416e9bc0980f03deb1c2a71312c199cb117a482c7b4cf5f462514e50",
       "curation": {
         "decision": "publish-site-and-resume",
@@ -71,7 +71,8 @@
         ],
         "reviewer": "rules-v1",
         "reviewedAt": "2026-11-22T14:08:16.521Z",
-        "siteVisible": true
+        "siteVisible": true,
+        "resumeOrder": 4
       },
       "durationHours": 8
     },
@@ -131,7 +132,7 @@
       "displayDate": "09/07/2026",
       "sourceFile": "Fundamentos de Modelos de Linguagem de Grande Escala  - LLM.pdf",
       "status": "published",
-      "displayOrder": null,
+      "displayOrder": 8,
       "sha256": "489c3e6441ee5cd97b79f17e46e9aac81293880fc1549fee2a8461267a77543b",
       "curation": {
         "decision": "publish-site-and-resume",
@@ -139,11 +140,13 @@
         "reasons": [
           "PDF metadata confirmed",
           "data-career alignment",
-          "eligible duration or professional credential"
+          "eligible duration or professional credential",
+          "selecionado para o currículo em 21/12/2026"
         ],
-        "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z",
-        "siteVisible": false
+        "reviewer": "human",
+        "reviewedAt": "2026-12-22T00:30:00.000Z",
+        "siteVisible": true,
+        "resumeOrder": 8
       },
       "durationHours": 1
     },
@@ -203,7 +206,7 @@
       "displayDate": "31/07/2026",
       "sourceFile": "Utilizando Microsoft Copilot para escrever consultas SQL.pdf",
       "status": "published",
-      "displayOrder": null,
+      "displayOrder": 6,
       "sha256": "f1389444d01caab143602c8454822f3867c442f4d6175e48fa12ae92ada3b200",
       "curation": {
         "decision": "publish-site-and-resume",
@@ -211,11 +214,13 @@
         "reasons": [
           "PDF metadata confirmed",
           "data-career alignment",
-          "eligible duration or professional credential"
+          "eligible duration or professional credential",
+          "selecionado para o currículo em 21/12/2026"
         ],
-        "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z",
-        "siteVisible": false
+        "reviewer": "human",
+        "reviewedAt": "2026-12-22T00:30:00.000Z",
+        "siteVisible": true,
+        "resumeOrder": 6
       },
       "durationHours": 2
     },
@@ -300,7 +305,7 @@
       "sourceFile": "Administrando Banco de Dados.pdf",
       "sha256": "0197a9a2eb2ad291ddf80976162135e2d3a4ce73e725ff3e4747f832482140b5",
       "status": "published",
-      "displayOrder": 4,
+      "displayOrder": 7,
       "curation": {
         "decision": "publish-site-and-resume",
         "confidence": "high",
@@ -312,7 +317,7 @@
         "reviewer": "rules-v1",
         "reviewedAt": "2026-11-22T14:08:16.521Z",
         "siteVisible": true,
-        "resumeOrder": 4
+        "resumeOrder": 7
       },
       "durationHours": 15
     },
@@ -1567,18 +1572,18 @@
       "displayDate": "14/07/2026",
       "sourceFile": "Técnicas de Engenharia de Prompt.pdf",
       "sha256": "9e35fe09551addc5745433192cf938a9d2e12499a98593567ce206b860e5dcc8",
-      "status": "review",
-      "displayOrder": null,
+      "status": "published",
+      "displayOrder": 11,
       "curation": {
-        "decision": "review-evidence",
-        "confidence": "medium",
+        "decision": "publish-site-and-resume",
+        "confidence": "high",
         "reasons": [
-          "confirme título, emissor, data e titular no PDF",
-          "aderência insuficiente às competências do portfólio",
-          "carga horária abaixo de 4 h ou sem comprovação"
+          "PDF conferido visualmente em 21/12/2026: título, emissor, data e titular confirmados"
         ],
-        "reviewer": "rules-v1",
-        "reviewedAt": "2026-12-04T22:10:18.954Z"
+        "reviewer": "human",
+        "reviewedAt": "2026-12-22T00:30:00.000Z",
+        "siteVisible": true,
+        "resumeOrder": 11
       },
       "durationHours": 2,
       "automation": {
@@ -1841,17 +1846,18 @@
       "durationHours": 2,
       "sourceFile": "fundamentos de business intelligence (bi).pdf",
       "sha256": "781fa5b41fa69eb327ac86cd4b209313a495313429ab99804c4255671936b22c",
-      "status": "review",
-      "displayOrder": null,
+      "status": "published",
+      "displayOrder": 5,
       "curation": {
-        "decision": "review-evidence",
-        "confidence": "medium",
+        "decision": "publish-site-and-resume",
+        "confidence": "high",
         "reasons": [
-          "confirme título, emissor, data e titular no PDF",
-          "carga horária abaixo de 4 h ou sem comprovação"
+          "PDF conferido visualmente em 21/12/2026: título, emissor, data e titular confirmados"
         ],
-        "reviewer": "rules-v1",
-        "reviewedAt": "2026-12-04T22:10:18.955Z"
+        "reviewer": "human",
+        "reviewedAt": "2026-12-22T00:30:00.000Z",
+        "siteVisible": true,
+        "resumeOrder": 5
       },
       "automation": {
         "evidence": {
@@ -2046,7 +2052,7 @@
       "sourceFile": "AI reports com Ecel, GPT agents e Claude.pdf",
       "sha256": "e33b409c0deeb1a07a8c73ce97fd8a98546e67ef0d1f621f2c5e5c402b33aaf3",
       "status": "published",
-      "displayOrder": null,
+      "displayOrder": 12,
       "automation": {
         "discoveredBy": "certificate-ingestion-v1",
         "discoveredAt": "2026-11-22T12:58:24.219Z",
@@ -2063,11 +2069,13 @@
         "reasons": [
           "PDF metadata confirmed",
           "data-career alignment",
-          "eligible duration or professional credential"
+          "eligible duration or professional credential",
+          "selecionado para o currículo em 21/12/2026"
         ],
-        "reviewer": "rules-v1",
-        "reviewedAt": "2026-11-22T14:08:16.521Z",
-        "siteVisible": false
+        "reviewer": "human",
+        "reviewedAt": "2026-12-22T00:30:00.000Z",
+        "siteVisible": true,
+        "resumeOrder": 12
       }
     },
     {
@@ -2079,8 +2087,8 @@
       "durationHours": 1,
       "sourceFile": "aplicacoes praticas de LLMs.pdf",
       "sha256": "c42d9c56666dfd977a63782af3441d1a8bb0b620cab3c77dcf162eeb2b4b3504",
-      "status": "review",
-      "displayOrder": null,
+      "status": "published",
+      "displayOrder": 10,
       "automation": {
         "discoveredBy": "certificate-ingestion-v1",
         "discoveredAt": "2026-11-22T12:58:24.243Z",
@@ -2095,15 +2103,15 @@
         }
       },
       "curation": {
-        "decision": "review-evidence",
-        "confidence": "medium",
+        "decision": "publish-site-and-resume",
+        "confidence": "high",
         "reasons": [
-          "confirme título, emissor, data e titular no PDF",
-          "aderência insuficiente às competências do portfólio",
-          "carga horária abaixo de 4 h ou sem comprovação"
+          "PDF conferido visualmente em 21/12/2026: título, emissor, data e titular confirmados"
         ],
-        "reviewer": "rules-v1",
-        "reviewedAt": "2026-12-04T22:10:18.955Z"
+        "reviewer": "human",
+        "reviewedAt": "2026-12-22T00:30:00.000Z",
+        "siteVisible": true,
+        "resumeOrder": 10
       }
     },
     {
@@ -2151,8 +2159,8 @@
       "durationHours": 1,
       "sourceFile": "criando agentes de tratamento de dados.pdf",
       "sha256": "c85cb7ae7a6a220f629442029cb12f64f7274e0a1683902ab1169c51330e730e",
-      "status": "review",
-      "displayOrder": null,
+      "status": "published",
+      "displayOrder": 9,
       "automation": {
         "discoveredBy": "certificate-ingestion-v1",
         "discoveredAt": "2026-11-22T12:58:24.273Z",
@@ -2167,14 +2175,15 @@
         }
       },
       "curation": {
-        "decision": "review-evidence",
-        "confidence": "medium",
+        "decision": "publish-site-and-resume",
+        "confidence": "high",
         "reasons": [
-          "confirme título, emissor, data e titular no PDF",
-          "carga horária abaixo de 4 h ou sem comprovação"
+          "PDF conferido visualmente em 21/12/2026: título, emissor, data e titular confirmados"
         ],
-        "reviewer": "rules-v1",
-        "reviewedAt": "2026-12-04T22:10:18.956Z"
+        "reviewer": "human",
+        "reviewedAt": "2026-12-22T00:30:00.000Z",
+        "siteVisible": true,
+        "resumeOrder": 9
       }
     },
     {
@@ -2186,7 +2195,7 @@
       "durationHours": 1,
       "sourceFile": "fundamentos teoricos sobre ETL.pdf",
       "sha256": "8560519313d9188dc8541542e1d5c7f4c6db0b4ab18aa0f8a5c02e2309fa497d",
-      "status": "review",
+      "status": "published",
       "displayOrder": null,
       "automation": {
         "discoveredBy": "certificate-ingestion-v1",
@@ -2202,15 +2211,14 @@
         }
       },
       "curation": {
-        "decision": "review-evidence",
-        "confidence": "medium",
+        "decision": "publish-catalog",
+        "confidence": "high",
         "reasons": [
-          "confirme título, emissor, data e titular no PDF",
-          "aderência insuficiente às competências do portfólio",
-          "carga horária abaixo de 4 h ou sem comprovação"
+          "PDF conferido visualmente em 21/12/2026: título, emissor, data e titular confirmados"
         ],
-        "reviewer": "rules-v1",
-        "reviewedAt": "2026-12-04T22:10:18.956Z"
+        "reviewer": "human",
+        "reviewedAt": "2026-12-22T00:30:00.000Z",
+        "siteVisible": false
       }
     }
   ]

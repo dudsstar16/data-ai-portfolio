@@ -15,10 +15,10 @@ Use esta skill quando novos PDFs forem incluídos em `curriculo/06-certificados/
 
 ## Limites de publicação automática
 
-- Só publique certificado novo se o PDF confirmar título, emissor e data, a origem for reconhecida, a aderência for suficiente e ele tiver ao menos 4 horas ou for uma certificação profissional.
+- Só publique certificado novo se o PDF confirmar título, emissor e data, a origem for reconhecida, a aderência for suficiente e ele tiver ao menos 4 horas ou for uma certificação profissional. Cursos curtos só entram por curadoria humana (`reviewer: "human"`), depois de conferir o PDF.
 - Só publique projeto novo se o README demonstrar problema, dados, método, validação, resultado e execução, e se houver espaço no portfólio principal.
 - Nunca invente informações, exclua conteúdo publicado automaticamente ou antecipe a promoção planejada.
-- Preserve o limite definido em `data/career-profile.json`: oito certificados no site, seis no currículo e seis projetos principais.
+- Preserve o limite definido em `data/career-profile.json`: doze certificados no site, doze no currículo e seis projetos principais.
 - Registre toda decisão no campo `curation`; itens sem evidência ficam em `review`.
 
 ## Publicação do site
